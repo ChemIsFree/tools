@@ -1719,6 +1719,55 @@ tools:
     Requires a previously selected pocket and coordinates; it is a generative-design method, not a
     pocket detector. Research code may require legacy dependency pinning, a compatible compute
     environment, and independent structure/chemistry validation.
+- id: admetica
+  name: Admetica
+  description: Open-source ADMET prediction toolkit providing 23 pre-trained models with reproducible command-line, Python, and local REST API workflows for small-molecule property prediction.
+  catalogue: app
+  domain:
+  - admet-prediction
+  tasks:
+  - adme
+  - toxicity
+  - physicochemical-properties
+  category:
+  - drug-discovery
+  - machine-learning
+  type: software
+  access:
+  - free
+  - open-source
+  source_available: true
+  license: MIT
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - cli
+  - api
+  - python
+  languages:
+  - python
+  gpu: optional
+  installation:
+  - pip
+  - source
+  status: active
+  developers:
+  - Datagrok AI contributors
+  website: https://github.com/datagrok-ai/admetica
+  repository:
+  - https://github.com/datagrok-ai/admetica
+  documentation: https://github.com/datagrok-ai/admetica
+  citation: []
+  chemisfree_status: curated-resource
+  verification:
+    status: verified
+    last_checked: '2026-12-21'
+  notes: >-
+    The MIT-licensed toolkit exposes local CLI and API prediction workflows. Its optional
+    Datagrok integration requires the separate Datagrok platform.
+
 - id: admet-ai
   name: ADMET-AI
   description: Open-source ADMET property-prediction package with a hosted web interface/API for rapid multi-endpoint prediction from molecular structures.
@@ -6871,7 +6920,7 @@ tools:
   notes: "Review training domains, endpoint definitions and uncertainty before interpreting predictions."
 
 - id: biotransformer
-  name: "BioTransformer 3.0"
+  name: "BioTransformer"
   description: "Biotransformation prediction tool for proposing metabolite structures and reaction pathways for xenobiotics, drugs and environmental chemicals."
   catalogue: app
   domain:
@@ -12507,6 +12556,50 @@ tools:
   chemisfree_status: curated-resource
   notes: License and redistribution terms have not yet been independently verified for this entry; do not imply open-source status without checking the official project terms.
 
+
+- id: ranqsar
+  name: RANQSAR
+  description: Portable standalone application for reproducible machine-learning regression QSAR, combining molecular feature generation, model training, validation, applicability-domain analysis, uncertainty estimation, and automated reporting.
+  catalogue: app
+  domain:
+  - ligand-based-qsar
+  tasks:
+  - qsar
+  - machine-learning
+  category:
+  - drug-discovery
+  - machine-learning
+  type: software
+  access:
+  - free
+  source_available: false
+  license: "Not specified; the paper describes the software as open-source"
+  platforms:
+  - windows
+  interface:
+  - gui
+  languages:
+  - python
+  gpu: not-required
+  installation:
+  - binary
+  status: active
+  developers:
+  - RANQSAR contributors
+  website: https://zenodo.org/records/19309712
+  repository: []
+  documentation: https://doi.org/10.1007/s10822-026-00881-8
+  citation:
+  - https://doi.org/10.1007/s10822-026-00881-8
+  - https://doi.org/10.5281/zenodo.19309712
+  chemisfree_status: curated-resource
+  verification:
+    status: verified
+    last_checked: '2026-12-21'
+  notes: >-
+    The portable Windows release provides an accessible GUI for model development and validation.
+    The paper describes it as open-source, but the current Zenodo v3 record does not state an
+    explicit software licence; verify reuse terms before redistribution.
 
 - id: qsartuna
   name: QSARtuna
