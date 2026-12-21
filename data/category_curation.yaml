@@ -62,7 +62,6 @@ category_curation:
       - "ProxyBind"
       - "SuperNatural 3.0"
       - "RCSB Protein Data Bank (PDB)"
-      - "AlphaFold Protein Structure Database"
       - "GPCRdb"
       - "KLIFS"
       - "BioLiP2"
