@@ -219,7 +219,7 @@ domains:
       - assayer-posebusters
       - assayer-posecheck
       - ringtail
-      - assayer-oddt
+      - oddt
       - assayer-dockingpie
   structure-based-discovery:
     tools: []
