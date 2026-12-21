@@ -203,6 +203,30 @@ category_curation:
         - "gmx_MMPBSA"
         - "MMPBSA.py"
 
+  # De Novo Design is an explicit shortlist of usable medicinal-chemistry generation and hit-expansion tools.
+  de-novo-design:
+    keep:
+      - "REINVENT4"
+      - "DrugEx"
+      - "CReM-pharm"
+      - "Fragmenstein"
+      - "SyntheMol"
+      - "RxnFlow"
+    resources:
+      - "GenBench3D"
+      - "GuacaMol"
+      - "MOSES"
+    subcategories:
+      goal-directed-multiobjective-generation:
+        - "REINVENT4"
+        - "DrugEx"
+      pharmacophore-fragment-guided-design:
+        - "CReM-pharm"
+        - "Fragmenstein"
+      synthesis-aware-generation:
+        - "SyntheMol"
+        - "RxnFlow"
+
   # Cheminformatics is a focused medicinal-chemistry toolkit shortlist.
   cheminformatics:
     keep:
@@ -976,6 +1000,61 @@ category_curation:
       repository: https://github.com/dan2097/opsin
       documentation: https://www.ebi.ac.uk/opsin/
       notes: "Open-source IUPAC name-to-structure parser with web, API and Java/CLI options; outputs include SMILES, CML and InChI. It is not a general resolver for trivial names, and returned structures should be checked for nomenclature coverage and stereochemistry."
+
+    - names: [DrugEx]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      repository: https://github.com/CDDLeiden/DrugEx
+      documentation: https://cddleiden.github.io/DrugEx/docs/
+      interface: [python, cli]
+      notes: "Maintained open-source package for de novo molecular generation with multiple deep-learning architectures, scoring tools and multi-objective reinforcement-learning optimization."
+
+    - names: [RxnFlow]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      repository: https://github.com/SeonghwanSeo/RxnFlow
+      documentation: https://github.com/SeonghwanSeo/RxnFlow
+      interface: [python, cli]
+      notes: "Synthesis-aware GFlowNet molecular design. Requires a building-block library and a configured reaction-template environment; the upstream v2 release is the recommended starting point."
+
+    - names: [GenBench3D]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      repository: https://github.com/bbaillif/genbench3d
+      documentation: https://github.com/bbaillif/genbench3d
+      notes: "Supporting evaluation package for 3D generative models. Its Validity3D metric assesses generated ligand geometry; some optional scoring integrations require separately licensed commercial software or reference data."
+
+    - names: [GuacaMol]
+      catalogue: resource
+      resource_type: dataset
+      type: dataset
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      repository: https://github.com/BenevolentAI/guacamol
+      notes: "Established benchmark suite for distribution-learning and goal-directed molecular generation; use as a reproducible comparative benchmark, not as evidence of biological activity or synthetic feasibility."
+
+    - names: [MOSES]
+      catalogue: resource
+      resource_type: dataset
+      type: dataset
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      repository: https://github.com/molecularsets/moses
+      notes: "Established molecular-generation benchmark and reference dataset for validity, uniqueness, novelty and diversity comparisons; it does not validate target activity or synthetic accessibility."
 
   category_membership:
     target-identification:
