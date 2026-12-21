@@ -203,6 +203,35 @@ category_curation:
         - "gmx_MMPBSA"
         - "MMPBSA.py"
 
+  # Cheminformatics is a focused medicinal-chemistry toolkit shortlist.
+  cheminformatics:
+    keep:
+      - "CataList"
+      - "DataWarrior"
+      - "KNIME Analytics Platform"
+      - "Ketcher"
+      - "Open Babel"
+      - "Dimorphite-DL"
+      - "ChEMBL Beaker"
+      - "OPSIN"
+    resources:
+      - "RDKit"
+      - "Datamol"
+      - "ChEMBL"
+      - "PubChem"
+    subcategories:
+      structure-drawing-conversion-name-resolution:
+        - "Ketcher"
+        - "Open Babel"
+        - "OPSIN"
+      structure-standardization-protonation:
+        - "Dimorphite-DL"
+        - "ChEMBL Beaker"
+      sar-compound-analysis-workflows:
+        - "CataList"
+        - "DataWarrior"
+        - "KNIME Analytics Platform"
+
   # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
   exclude_registry:
     - "ZINC22"
@@ -916,6 +945,37 @@ category_curation:
       type: library
       status: "Unmaintained"
       notes: "The upstream project is no longer actively maintained and recommends deeptime for ongoing Markov-state-model and trajectory-analysis work."
+
+    - names: [ChEMBL Beaker]
+      replace_categories: true
+      categories: [cheminformatics, nomenclature-format-conversion]
+      catalogue: app
+      type: web-tool
+      clear_resource_type: true
+      access: [free-web]
+      source_available: false
+      license: "EMBL-EBI hosted REST service; check provider terms for automated or high-volume use."
+      platforms: [web]
+      interface: [web, api]
+      website: https://www.ebi.ac.uk/chembl/api/utils/docs
+      documentation: https://chembl.gitbook.io/chembl-interface-documentation/web-services/cheminformatic-utils-web-services
+      notes: "REST utilities for chemical structure checks and standardisation, parent retrieval, physicochemical properties, similarity and format conversion. It is an API service, not the ChEMBL bioactivity database."
+
+    - names: [OPSIN]
+      replace_categories: true
+      categories: [cheminformatics, nomenclature-format-conversion]
+      catalogue: app
+      type: web-tool
+      clear_resource_type: true
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      platforms: [web, linux, macos, windows]
+      interface: [web, cli, java]
+      website: https://www.ebi.ac.uk/opsin/
+      repository: https://github.com/dan2097/opsin
+      documentation: https://www.ebi.ac.uk/opsin/
+      notes: "Open-source IUPAC name-to-structure parser with web, API and Java/CLI options; outputs include SMILES, CML and InChI. It is not a general resolver for trivial names, and returned structures should be checked for nomenclature coverage and stereochemistry."
 
   category_membership:
     target-identification:
