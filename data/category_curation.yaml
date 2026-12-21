@@ -145,6 +145,64 @@ category_curation:
         - "Open Drug Discovery Toolkit (ODDT)"
         - "DockingPie"
 
+  # Molecular Dynamics is a focused shortlist of practical simulation and analysis software.
+  molecular-dynamics:
+    keep:
+      - "GROMACS"
+      - "NAMD"
+      - "AmberTools"
+      - "OpenMM"
+      - "CHAPERONg"
+      - "BioBB Workflows"
+      - "QwikMD"
+      - "CHARMM-GUI"
+      - "ACPYPE"
+      - "CGenFF"
+      - "LigParGen"
+      - "Espaloma"
+      - "OpenMMDL"
+      - "Packmol"
+      - "VMD — Visual Molecular Dynamics"
+      - "cpptraj / pytraj"
+      - "ProLIF"
+      - "MDANCE"
+      - "PLUMED"
+      - "OpenFE"
+      - "gmx_MMPBSA"
+      - "MMPBSA.py"
+    resources:
+      - "MDAnalysis"
+      - "Open Force Field (Sage)"
+      - "PyMBAR"
+      - "deeptime"
+    subcategories:
+      simulation-engines-workflow-automation:
+        - "GROMACS"
+        - "NAMD"
+        - "AmberTools"
+        - "OpenMM"
+        - "CHAPERONg"
+        - "BioBB Workflows"
+        - "QwikMD"
+      system-preparation-ligand-parameterisation:
+        - "CHARMM-GUI"
+        - "ACPYPE"
+        - "CGenFF"
+        - "LigParGen"
+        - "Espaloma"
+        - "OpenMMDL"
+        - "Packmol"
+      trajectory-analysis-visualization:
+        - "VMD — Visual Molecular Dynamics"
+        - "cpptraj / pytraj"
+        - "ProLIF"
+        - "MDANCE"
+      enhanced-sampling-free-energy:
+        - "PLUMED"
+        - "OpenFE"
+        - "gmx_MMPBSA"
+        - "MMPBSA.py"
+
   # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
   exclude_registry:
     - "ZINC22"
@@ -820,6 +878,42 @@ category_curation:
       catalogue: resource
       resource_type: library
       type: library
+
+    - names: [OpenMM]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      notes: "Core molecular-simulation engine and Python toolkit; included as a primary MD application rather than a supporting library."
+
+    - names: [CHARMM-GUI]
+      replace_categories: true
+      categories: [molecular-dynamics]
+      catalogue: app
+      type: web-tool
+      access: [free-web]
+      source_available: false
+      license: "Free hosted web service; no open-source software licence is implied."
+      interface: [web]
+      website: https://www.charmm-gui.org/
+      clear_resource_type: true
+
+    - names: [ProLIF]
+      add_categories: [molecular-dynamics]
+
+    - names: [MDWeb]
+      replace_categories: true
+      categories: [organization]
+      status: "Discontinued"
+      notes: "The MDWeb service has been discontinued; the provider points users to BioBB Workflows as its successor."
+
+    - names: [PyEMMA]
+      replace_categories: true
+      categories: [libraries-datasets]
+      catalogue: resource
+      resource_type: library
+      type: library
+      status: "Unmaintained"
+      notes: "The upstream project is no longer actively maintained and recommends deeptime for ongoing Markov-state-model and trajectory-analysis work."
 
   category_membership:
     target-identification:
