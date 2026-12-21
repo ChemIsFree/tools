@@ -223,6 +223,30 @@ domains:
       - assayer-dockingpie
   structure-based-discovery:
     tools: []
+  molecular-dynamics:
+    tools:
+      - gromacs
+      - namd
+      - ambertools
+      - openmm
+      - chaperong
+      - biobb-workflows
+      - qwikmd
+      - charmm-gui
+      - acpype
+      - cgenff
+      - ligpargen
+      - espaloma
+      - openmmdl
+      - assayer-packmol
+      - vmd
+      - cpptraj-pytraj
+      - prolif
+      - assayer-mdance
+      - plumed
+      - openfe
+      - gmx-mmpbsa
+      - mmpbsa-py
   molecular-properties-admet:
     tools:
       - assayer-swissadme
