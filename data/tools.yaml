@@ -13527,3 +13527,41 @@ tools:
     user-selected domains and explicit metal-ion handling. Predicted pockets and
     poses remain computational hypotheses and should be validated against structural
     and experimental evidence.
+
+- id: qsardb
+  name: QsarDB
+  description: FAIR repository for QSAR/QSPR data, prediction models and QMRF model documentation, with services for model inspection and prediction.
+  catalogue: resource
+  resource_type: database
+  domain:
+  - ligand-based-qsar
+  - libraries-datasets
+  tasks:
+  - qsar
+  - benchmarks-datasets
+  category:
+  - data-and-databases
+  - machine-learning
+  - drug-discovery
+  type: database
+  access:
+  - free-web
+  source_available: false
+  license: Model-specific; check the terms for each archived model and dataset.
+  platforms:
+  - web
+  interface:
+  - web
+  languages: []
+  gpu: not-required
+  installation:
+  - web
+  status: active
+  developers:
+  - QsarDB contributors
+  website: https://qsardb.org/
+  repository: []
+  documentation: https://www.qsardb.org/about/qsardb
+  citation: []
+  chemisfree_status: curated-resource
+  notes: FAIR archive of QSAR/QSPR data and models, QMRF reports and prediction services. Reusability of each archived model and dataset remains governed by its own terms.
