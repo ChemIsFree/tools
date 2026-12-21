@@ -10,10 +10,11 @@ Predict physicochemical, absorption, distribution, metabolism, excretion, and to
 |---|---|---|---|---|---|
 | [ADMET-AI](https://admet.ai.greenstonebio.com/) | ADME Prediction; Toxicity Prediction; Drug-Likeness; Physicochemical Properties | Free / Open Source | GUI / Web + CLI | Linux / Macos / Windows / Web | Curated Resource |
 | [ADMETboost](https://ai-druglab.smu.edu/admet) | ADME Prediction; Toxicity Prediction; Physicochemical Properties | Free Web | GUI / Web | Web | Curated Resource |
+| [Admetica](https://github.com/datagrok-ai/admetica) | ADME Prediction; Toxicity Prediction; Physicochemical Properties | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
 | [ADMETlab 3.0](https://admetlab3.scbdd.com/) | ADME Prediction; Toxicity Prediction; Drug-Likeness; Physicochemical Properties | Free | GUI / Web | Web | Curated Resource |
 | [admetSAR 2.0](http://lmmd.ecust.edu.cn/admetsar2/) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [admetSAR 3.0](http://lmmd.ecust.edu.cn/admetsar3/) | — | Free Web | GUI / Web | Web | Curated Resource |
-| [BioTransformer 3.0](https://biotransformer.ca/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [BioTransformer](https://biotransformer.ca/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [CataList](https://github.com/DionysisKampasis/CataList) | Inventory Management; Structure Elucidation; Chemical Structure Drawing & Editing; Molecular Descriptors & Properties; Structure Search | Free | GUI / Web | Desktop | **ChemIsFree Project** |
 | [DataWarrior](https://openmolecules.org/datawarrior/) | Bioactivity Analysis; Data Curation; Chemical Data Analysis; Molecular Descriptors & Properties; Scaffold Analysis; QSAR & Predictive Modelling; Structure Conversion; Molecular Visualization | Free / Open Source | GUI / Web | Linux / Macos / Windows / Desktop | Curated Resource |
 | [Deep-PK](https://biosig.lab.uq.edu.au/deeppk/prediction) | ADME Prediction; Toxicity Prediction; Drug-Likeness; Physicochemical Properties | Free | GUI / Web | Web | Curated Resource |

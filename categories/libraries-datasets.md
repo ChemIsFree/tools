@@ -126,6 +126,7 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [PubChem BioAssay](https://pubchem.ncbi.nlm.nih.gov/) | database | — | Free Web | CLI |
 | [PyMBAR](https://github.com/choderalab/pymbar) | library | Molecular Dynamics | Open Source | — |
 | [QMugs](https://www.nature.com/articles/s41597-022-01390-7) | dataset | — | Free | CLI |
+| [QsarDB](https://qsardb.org/) | database | QSAR & Predictive Modelling; Benchmarks & Datasets | Free Web | GUI / Web |
 | [RAscore](https://github.com/reymond-group/RAscore) | library | Retrosynthesis | Free | — |
 | [RCSB Protein Data Bank (PDB)](https://www.rcsb.org/) | database | Binding-Site Analysis; Protein Preparation; Molecular Visualization; 3D Structure Analysis; Structure Search | Free | GUI / Web |
 | [RDKit](https://www.rdkit.org/) | library | Structure Conversion; Ligand Preparation; Molecular Descriptors & Properties; Structure Search; Chemical Space Analysis | Free / Open Source | — |
