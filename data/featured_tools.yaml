@@ -164,6 +164,7 @@ domains:
       - pharmit
       - swisssimilarity
       - datawarrior
+      - ranqsar
   structure-based:
     tools:
       - alphafold-3-server
@@ -244,18 +245,17 @@ domains:
       - mmpbsa-py
   molecular-properties-admet:
     tools:
-      - assayer-swissadme
-      - assayer-admet-ai
-      - assayer-admetlab-3-0
-      - assayer-pkcsm
-      - assayer-protox-3-0
-      - assayer-admet-xgboost
-      - assayer-admetopt2
-      - assayer-openadmet
-      - assayer-chembl-downloader
-      - assayer-open-systems-pharmacology-pk-sim-mobi
-      - opera
+      - admet-ai
+      - admetica
+      - admetlab-3-0
+      - admetsar3
+      - deep-pk
+      - pkcsm
+      - swissadme
+      - protox-3-0
       - assayer-opera
+      - biotransformer
+      - assayer-open-systems-pharmacology-pk-sim-mobi
   synthesis-reaction-design:
     tools:
       - synthemol
