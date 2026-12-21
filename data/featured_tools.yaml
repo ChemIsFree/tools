@@ -169,32 +169,60 @@ domains:
       - assayer-predms
       - assayer-phytochemdb
 
-  structure-based-discovery:
+  structure-based:
     tools:
-      - gnina
+      - alphafold-3-server
+      - colabfold
+      - assayer-swiss-model
+      - pdbfixer
+      - assayer-pdb2pqr-apbs
+      - propka
+      - meeko
+      - assayer-checkmymetal
+      - p2rank
+      - fpocket
+      - dogsitescorer
+      - ftmap
+      - cavityplus
+      - assayer-lacuna
+      - pocketminer
+      - deeppocket
       - autodock-vina
-      - assayer-autodock-gpu
-      - assayer-diffdock
-      - assayer-dynamicbind
-      - assayer-colabfold
-      - assayer-esm-facebookresearch
-      - boltz-2
-      - assayer-p2rank
-      - assayer-fpocket
-      - assayer-proteinsplus-dogsitescorer
-      - assayer-haddock3
-      - plip-protein-ligand-interaction-profiler
-      - assayer-prolif
-      - openmm
-      - assayer-gromacs
-      - assayer-charmm-gui
-      - assayer-virtualflow
-      - dynamut2
-      - assayer-ligan
-      - assayer-protenix-dock
-      - assayer-pydocksaxs
-      - assayer-bionoinet
+      - gnina
+      - dock6
+      - autodock-gpu
+      - uni-dock
+      - dockthor
       - cb-dock3
+      - swissdock
+      - pyrx
+      - virtualflow
+      - assayer-dockm8
+      - pharmit
+      - assayer-diffdock
+      - assayer-flowdock
+      - assayer-dynamicbind
+      - assayer-protenix-dock
+      - assayer-pocketvina
+      - flexaid
+      - assayer-metaldock
+      - fragmenstein
+      - assayer-fragpele
+      - pocket2mol
+      - diffsbdd
+      - assayer-targetdiff
+      - pocketflow
+      - molcraft
+      - assayer-crem-dock
+      - plip
+      - prolif
+      - assayer-posebusters
+      - assayer-posecheck
+      - ringtail
+      - assayer-oddt
+      - assayer-dockingpie
+  structure-based-discovery:
+    tools: []
   molecular-properties-admet:
     tools:
       - assayer-swissadme
