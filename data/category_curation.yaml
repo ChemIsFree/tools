@@ -332,6 +332,37 @@ category_curation:
       mechanistic-pk-pbpk-modelling:
         - "Open Systems Pharmacology (PK-Sim/MoBi)"
 
+
+  # Retrosynthesis is a curated set of practical route planners, not every reaction-model repository.
+  retrosynthesis:
+    keep:
+      - "AiZynthFinder"
+      - "ASKCOS"
+      - "SynPlanner"
+      - "RXN-Sandbox"
+      - "RXN for Chemistry"
+      - "RetroBioCat"
+    resources:
+      - "AiZynthModels"
+      - "Syntheseus"
+      - "LinChemIn"
+      - "PaRoutes"
+      - "RetroRules"
+      - "RAscore"
+      - "BR-SAScore"
+      - "SCScore"
+      - "SYBA"
+      - "USPTO Patent Reaction Dataset"
+    subcategories:
+      multi-step-retrosynthetic-route-planning:
+        - "AiZynthFinder"
+        - "ASKCOS"
+        - "SynPlanner"
+        - "RXN-Sandbox"
+        - "RXN for Chemistry"
+      biocatalytic-pathway-planning:
+        - "RetroBioCat"
+
   # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
   exclude_registry:
     - "ZINC22"
@@ -1210,6 +1241,174 @@ category_curation:
 
     - names: [VEGA QSAR]
       notes: "Free GPL-3.0 software for applying curated QSAR models, especially toxicological, ecotoxicological and environmental/physicochemical endpoints. Review each model's applicability domain, reliability and endpoint definition; it is not a general bioactivity predictor."
+
+
+    # Retrosynthesis metadata corrections and supporting-resource classification.
+    - names: [ASKCOS]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      access: [free, open-source]
+      source_available: true
+      license: "MPL-2.0 for code; data and trained models use CC BY-NC-SA terms (non-commercial)"
+      website: https://askcos.mit.edu/
+      repository: https://gitlab.com/mlpds_mit/askcosv2/askcos2_core
+      documentation: https://askcos.github.io/
+      platforms: [web, linux, macos, windows]
+      interface: [web, cli, python]
+      languages: [python]
+      installation: [web, docker, source]
+      status: active
+      notes: "Public shared web instance plus self-hosted deployment. The public site is not a secure location for proprietary structures. The application code is MPL-2.0, but its data and trained models are CC BY-NC-SA; check the terms of each model/data release."
+
+    - names: [SynPlanner]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      website: https://github.com/Laboratoire-de-Chemoinformatique/SynPlanner
+      repository: https://github.com/Laboratoire-de-Chemoinformatique/SynPlanner
+      documentation: https://synplanner.readthedocs.io/
+      platforms: [linux, macos, windows]
+      interface: [cli, gui, python]
+      languages: [python]
+      installation: [pip, docker, source]
+      status: active
+      citation: ["https://doi.org/10.1021/acs.jcim.4c02004"]
+      notes: "End-to-end, user-customisable synthesis-planning toolbox with reaction data curation, rule extraction, model training, MCTS route search, route clustering and GUI/HTML reports. Version 1.8.2 was updated in December 2026; requires Python 3.10-3.14, with Docker images for other platforms."
+
+    - names: [IBM RXN for Chemistry]
+      replace_categories: true
+      categories: [retrosynthesis]
+      name: "RXN for Chemistry"
+      description: "Hosted molecular-transformer platform for forward reaction prediction, retrosynthetic route planning and synthesis workflows."
+      catalogue: app
+      type: web-tool
+      clear_resource_type: true
+      access: [free-web]
+      source_available: false
+      license: "Hosted service; free UI tier, while programmatic API access requires an Individual or Team subscription"
+      website: https://rxn.app.accelerate.science/rxn/home
+      repository: []
+      documentation: https://accelerate-science.github.io/rxn/wrapper/intro.html
+      platforms: [web]
+      interface: [web]
+      installation: [web]
+      status: active
+      notes: "This entry points to the current Accelerate Science-hosted RXN for Chemistry service, not the former IBM-hosted endpoint retired on 28 October 2026. The free tier provides UI access only; API use requires a paid subscription. Review service privacy terms before uploading proprietary structures."
+
+    - names: [AiZynthModels]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free]
+      source_available: true
+      license: "Verify the current code, model and data licences in the upstream repository"
+      website: https://github.com/MolecularAI/aizynthmodels
+      repository: https://github.com/MolecularAI/aizynthmodels
+      documentation: https://github.com/MolecularAI/aizynthmodels
+      interface: [python, cli]
+      languages: [python]
+      platforms: [linux, macos, windows]
+      installation: [source]
+      status: active
+      notes: "Developer framework for training, evaluating and using synthesis-prediction models, including custom AiZynthFinder policies. It is a supporting model-development resource, not a standalone route-planning application."
+
+    - names: [Syntheseus]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      website: https://github.com/microsoft/syntheseus
+      repository: https://github.com/microsoft/syntheseus
+      documentation: https://microsoft.github.io/syntheseus/stable/
+      interface: [python, cli]
+      languages: [python]
+      installation: [pip, source]
+      status: active
+      notes: "Standardised Python framework combining search algorithms and reaction models for retrosynthesis inference and benchmarking; aimed at developers and researchers rather than chemists seeking a hosted planner."
+
+    - names: [LinChemIn]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free]
+      source_available: true
+      license: "Verify the current upstream licence"
+      website: https://github.com/syngenta/linchemin
+      repository: https://github.com/syngenta/linchemin
+      documentation: https://github.com/syngenta/linchemin
+      interface: [python, cli]
+      languages: [python]
+      installation: [pip, source]
+      status: active
+      notes: "Python utilities for representing, standardising, comparing and analysing multi-step reaction networks and retrosynthesis routes."
+
+    - names: [PaRoutes]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      website: https://github.com/MolecularAI/PaRoutes
+      repository: https://github.com/MolecularAI/PaRoutes
+      documentation: https://github.com/MolecularAI/PaRoutes
+      interface: [python, cli]
+      languages: [python]
+      installation: [source]
+      status: active
+      notes: "Benchmark package and multi-step route data for evaluating retrosynthesis planners; useful for comparing route-search systems under common conditions."
+
+    - names: [RetroRules]
+      replace_categories: true
+      categories: [retrosynthesis]
+      catalogue: resource
+      resource_type: database
+      type: database
+      access: [free]
+      source_available: false
+      license: "CC BY 4.0 for the reaction-rule database; check each release"
+      website: https://retrorules.org/
+      documentation: https://retrorules.org/
+      interface: [web]
+      platforms: [web]
+      installation: [web]
+      status: active
+      notes: "Database of reaction rules for metabolic pathway discovery and biocatalytic engineering; supports rule-based retrosynthesis workflows."
+
+    - names: [BR-SAScore]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free]
+      source_available: true
+      license: "Public code; explicit licence not confirmed"
+      website: https://pypi.org/project/BRSAScore/
+      repository: https://github.com/snu-micc/BR-SAScore
+      documentation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11267797/
+      interface: [python, cli]
+      languages: [python]
+      installation: [pip]
+      status: active
+      notes: "Building-block- and reaction-aware synthetic-accessibility scoring library. It estimates synthesizability; it does not generate a retrosynthetic route. Verify reuse terms before redistribution or commercial use."
+
 
 
   category_membership:
