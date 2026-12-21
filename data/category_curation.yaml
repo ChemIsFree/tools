@@ -256,6 +256,40 @@ category_curation:
         - "DataWarrior"
         - "KNIME Analytics Platform"
 
+  # Ligand-Based and QSAR is a focused shortlist of practical QSAR and ligand-screening applications.
+  ligand-based-qsar:
+    keep:
+      - "QSARtuna"
+      - "Chemprop"
+      - "QSPRpred"
+      - "OCHEM"
+      - "VEGA QSAR"
+      - "Pharmit"
+      - "SwissSimilarity"
+      - "DataWarrior"
+    resources:
+      - "DataSAIL"
+      - "QsarDB"
+      - "ChEMBL"
+      - "PubChem"
+      - "MoleculeNet"
+      - "Therapeutics Data Commons (TDC)"
+      - "DeepChem"
+      - "molfeat"
+      - "RDKit"
+    subcategories:
+      qsar-model-development-prediction:
+        - "QSARtuna"
+        - "Chemprop"
+        - "QSPRpred"
+        - "OCHEM"
+        - "VEGA QSAR"
+      ligand-similarity-virtual-screening:
+        - "Pharmit"
+        - "SwissSimilarity"
+      sar-activity-exploration:
+        - "DataWarrior"
+
   # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
   exclude_registry:
     - "ZINC22"
@@ -1055,6 +1089,77 @@ category_curation:
       license: MIT
       repository: https://github.com/molecularsets/moses
       notes: "Established molecular-generation benchmark and reference dataset for validity, uniqueness, novelty and diversity comparisons; it does not validate target activity or synthetic accessibility."
+
+
+    # Ligand-Based and QSAR metadata corrections and supporting-resource classification.
+    - names: [QSARtuna]
+      catalogue: app
+      type: software
+      access: [free, open-source]
+      source_available: true
+      license: Apache-2.0
+      website: https://github.com/MolecularAI/QSARtuna
+      repository: https://github.com/MolecularAI/QSARtuna
+      documentation: https://github.com/MolecularAI/QSARtuna
+      interface: [python, cli]
+      languages: [python]
+      status: active
+      notes: "Automated QSAR workflow that optimises descriptors and machine-learning model hyperparameters with Optuna. The upstream project metadata declares Apache-2.0."
+
+    - names: [Chemprop]
+      catalogue: app
+      type: software
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      website: https://chemprop.readthedocs.io/
+      repository: https://github.com/chemprop/chemprop
+      documentation: https://chemprop.readthedocs.io/
+      interface: [python, cli]
+      languages: [python]
+      status: active
+      notes: "Message-passing neural network framework for molecular property prediction. The upstream repository declares MIT; check the model, dataset and benchmark context for each use."
+
+    - names: [QSPRpred]
+      catalogue: app
+      type: software
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      website: https://github.com/CDDLeiden/QSPRpred
+      repository: https://github.com/CDDLeiden/QSPRpred
+      documentation: https://cddleiden.github.io/QSPRpred/docs/
+      interface: [python, cli]
+      languages: [python]
+      platforms: [linux, macos, windows]
+      status: active
+      notes: "Actively developed QSAR/QSPR modelling framework with a Python API and CLI, descriptor and model integrations, and Papyrus interoperability. Optional dependencies and integrations have their own compatibility requirements."
+
+    - names: [DataSAIL]
+      catalogue: resource
+      resource_type: library
+      type: library
+      access: [free, open-source]
+      source_available: true
+      license: MIT
+      website: https://github.com/kalininalab/DataSAIL
+      repository: https://github.com/kalininalab/DataSAIL
+      documentation: https://datasail.readthedocs.io/en/latest/
+      interface: [python, cli]
+      languages: [python]
+      platforms: [linux, macos, windows]
+      status: active
+      notes: "Supporting evaluation library for similarity-aware train/test splitting. It helps reduce chemical-series leakage; it is not itself a QSAR predictor."
+
+    - names: [Pharmit]
+      notes: "Web interface for pharmacophore, shape, substructure and similarity-based ligand screening. GitHub repository metadata reports Apache-2.0, while the upstream README describes BSD-3-Clause/GPL-2 licensing depending on build dependencies; check the exact distribution and bundled Open Babel terms."
+
+    - names: [SwissSimilarity]
+      notes: "Web platform for ligand-based virtual screening and analogue/scaffold search. Available compound libraries and their versions can vary; verify the selected library and release before interpreting results."
+
+    - names: [VEGA QSAR]
+      notes: "Free GPL-3.0 software for applying curated QSAR models, especially toxicological, ecotoxicological and environmental/physicochemical endpoints. Review each model's applicability domain, reliability and endpoint definition; it is not a general bioactivity predictor."
+
 
   category_membership:
     target-identification:
