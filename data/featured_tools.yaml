@@ -148,10 +148,12 @@ domains:
       - assayer-opsin
   de-novo-design:
     tools:
-      - assayer-denoptim
-      - assayer-helm-gpt
-      - assayer-ligan
-      - assayer-predms
+      - reinvent4
+      - drugex
+      - crem-pharm
+      - fragmenstein
+      - synthemol
+      - rxnflow
   ligand-based-discovery:
     tools:
       - assayer-reinvent4
