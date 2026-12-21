@@ -154,29 +154,16 @@ domains:
       - fragmenstein
       - synthemol
       - rxnflow
-  ligand-based-discovery:
+  ligand-based-qsar:
     tools:
-      - assayer-reinvent4
-      - synthemol
-      - assayer-safe
-      - assayer-reinvent
-      - crem-pharm
-      - promptsmiles
-      - deepchem
-      - assayer-dynamicbind
-      - assayer-chemprop
-      - assayer-pocket2mol
-      - assayer-targetdiff
-      - assayer-crem-dock
-      - assayer-deeppurpose
-      - assayer-uni-mol
-      - opera
-      - assayer-opera
-      - assayer-denoptim
-      - assayer-pcmol
-      - assayer-predms
-      - assayer-phytochemdb
-
+      - qsartuna
+      - chemprop
+      - assayer-qsprpred
+      - ochem
+      - vega
+      - pharmit
+      - swisssimilarity
+      - datawarrior
   structure-based:
     tools:
       - alphafold-3-server
