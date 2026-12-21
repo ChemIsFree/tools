@@ -267,6 +267,7 @@ category_curation:
       - "Pharmit"
       - "SwissSimilarity"
       - "DataWarrior"
+      - "RANQSAR"
     resources:
       - "DataSAIL"
       - "QsarDB"
@@ -284,11 +285,52 @@ category_curation:
         - "QSPRpred"
         - "OCHEM"
         - "VEGA QSAR"
+        - "RANQSAR"
       ligand-similarity-virtual-screening:
         - "Pharmit"
         - "SwissSimilarity"
       sar-activity-exploration:
         - "DataWarrior"
+
+
+  # ADMET Prediction is a focused shortlist across practical modelling workflows.
+  admet-prediction:
+    keep:
+      - "ADMET-AI"
+      - "Admetica"
+      - "ADMETlab 3.0"
+      - "admetSAR 3.0"
+      - "Deep-PK"
+      - "pkCSM"
+      - "SwissADME"
+      - "ProTox 3.0"
+      - "OPERA"
+      - "BioTransformer"
+      - "Open Systems Pharmacology (PK-Sim/MoBi)"
+    resources:
+      - "Therapeutics Data Commons (TDC)"
+      - "OpenADMET Models"
+      - "B3DB"
+      - "DILIrank"
+      - "hERG Central"
+      - "Tox21"
+      - "vNN-ADMET"
+    subcategories:
+      multi-endpoint-adme-profiling:
+        - "ADMET-AI"
+        - "Admetica"
+        - "ADMETlab 3.0"
+        - "admetSAR 3.0"
+        - "Deep-PK"
+        - "pkCSM"
+        - "SwissADME"
+      toxicity-safety-prediction:
+        - "ProTox 3.0"
+        - "OPERA"
+      metabolism-metabolite-prediction:
+        - "BioTransformer"
+      mechanistic-pk-pbpk-modelling:
+        - "Open Systems Pharmacology (PK-Sim/MoBi)"
 
   # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
   exclude_registry:
@@ -599,6 +641,15 @@ category_curation:
     - names: [OPERA]
       replace_categories: true
       categories: [admet-prediction, ligand-based-qsar]
+
+    - names: [B3DB]
+      catalogue: resource
+      resource_type: dataset
+      type: dataset
+      access: [free, open-source]
+      source_available: true
+      license: CC0-1.0
+      notes: "Curated blood-brain barrier permeability dataset with molecular structures and descriptors; use the source paper and dataset version when comparing permeability labels."
 
     - names: [GPCRdb, ZINClick, Therapeutic Target Database, UniProt, DrugBank, GtoPdb]
       add_categories: [target-identification, libraries-datasets]
