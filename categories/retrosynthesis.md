@@ -16,6 +16,8 @@ Plan synthetic routes, predict reactions, and assess retrosynthetic feasibility.
 | [LinChemIn](https://github.com/syngenta/linchemin) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [LocalRetro](https://github.com/kaist-silab/LocalRetro) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [MEGAN](https://github.com/molecule-one/megan) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [RetroBioCat](https://retrobiocat.com/) | Retrosynthesis; Synthetic Route Planning; Biocatalysis | Free Web / Open Source | GUI / Web | Web | Curated Resource |
+| [RXN-Sandbox](https://github.com/rxn4chemistry/rxn-sandbox) | Retrosynthesis; Reaction Prediction; Synthetic Route Planning | Free | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [Spaya](https://spaya.ai/) | — | Commercial | GUI / Web | Web | Curated Resource |
 | [SynNet](https://github.com/wengong-jin/nips19-synnet) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [SyntheMol](https://github.com/swansonk14/SyntheMol) | Generative Chemistry; Synthetic Route Planning | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
