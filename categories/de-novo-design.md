@@ -1,49 +1,42 @@
 # De Novo Design
 
-Generate and design novel small molecules, fragments, scaffolds, or protein/peptide binders.
+A compact selection of molecular generators and hit-expansion tools with clear medicinal-chemistry workflows. The focus is on property-directed design, fragment/pharmacophore-guided design and synthesis-aware generation.
 
 ---
 
 ## Applications
 
-| Application | Tasks | Access | Interface | Platforms | Status |
-|---|---|---|---|---|---|
-| [AutoGrow4](https://github.com/akamolecule/AutoGrow4) | Generative Chemistry | Free | CLI | Linux | Curated Resource |
-| [CReM-pharm](https://github.com/ci-lab-cz/crem-pharm) | Generative Chemistry; Pharmacophore Modelling | Free / Open Source | CLI | Linux | Curated Resource |
-| [DataWarrior](https://openmolecules.org/datawarrior/) | Bioactivity Analysis; Data Curation; Chemical Data Analysis; Molecular Descriptors & Properties; Scaffold Analysis; QSAR & Predictive Modelling; Structure Conversion; Molecular Visualization | Free / Open Source | GUI / Web | Linux / Macos / Windows / Desktop | Curated Resource |
-| [DeLinker](https://github.com/oxpig/DeLinker) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [DiffLinker](https://github.com/igashov/DiffLinker) | Generative Chemistry | Free | CLI | Linux | Curated Resource |
-| [DiffSBDD](https://github.com/arneschneuing/DiffSBDD) | Generative Chemistry | Free | CLI | Linux | Curated Resource |
-| [DrugEx](https://github.com/CDDLeiden/DrugEx) | Generative Chemistry | Free | CLI | Linux | Curated Resource |
-| [Fragmenstein](https://github.com/matteoferla/Fragmenstein) | Generative Chemistry; Pharmacophore Modelling; Scaffold Analysis; Structure-Based Virtual Screening; Structure Conversion | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [GenBench3D](https://github.com/bbaillif/genbench3d) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [GraphINVENT](https://github.com/MolecularAI/GraphINVENT) | Generative Chemistry | Free | CLI | Linux | Curated Resource |
-| [LigBuilder V3](http://202.127.18.221/LigBuilder/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [MolCRAFT](https://github.com/GenSI-THUAIR/MolCRAFT) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [MolGPT](https://github.com/devalab/molgpt) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [MolSnapper](https://github.com/oxpig/MolSnapper) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [Pocket2Mol](https://github.com/pengxingang/Pocket2Mol) | Generative Chemistry; Structure-Based Virtual Screening | Free / Open Source | CLI | Linux | Curated Resource |
-| [PocketFlow](https://github.com/Saoge123/PocketFlow) | — | — | CLI | Linux / Macos / Windows | Curated Resource |
-| [REINVENT4](https://github.com/MolecularAI/REINVENT4) | Generative Chemistry; Scaffold Analysis; Chemical Space Analysis | Free / Open Source | CLI | Linux | Curated Resource |
-| [RxnFlow](https://github.com/SeonghwanSeo/RxnFlow) | Generative Chemistry | Free | CLI | Linux | Curated Resource |
-| [STONED-SELFIES](https://github.com/aspuru-guzik-group/stoned-selfies) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [SynFlowNet](https://github.com/mirunacrt/synflownet) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [SynFormer](https://github.com/wenhao-gao/synformer) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [SynNet](https://github.com/wengong-jin/nips19-synnet) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [SyntaLinker](https://github.com/ycjing/SyntaLinker) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [SyntheMol](https://github.com/swansonk14/SyntheMol) | Generative Chemistry; Synthetic Route Planning | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [Synthetic Accessibility Score (SAscore)](https://github.com/rdkit/rdkit) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+### A. Goal-directed and multi-objective generation
 
-## Supporting Resources
+| Tool | Practical use |
+|---|---|
+| [REINVENT4](https://github.com/MolecularAI/REINVENT4) | De novo generation, scaffold hopping, R-group replacement, linker design and molecular optimization using configurable multi-component scoring, transfer learning and reinforcement learning. |
+| [DrugEx](https://github.com/CDDLeiden/DrugEx) | Multi-objective generative design using RNN, transformer and graph-based generators with customizable scoring and optimization workflows. |
 
-| Resource | Type | Tasks | Access | Interface |
-|---|---|---|---|---|
-| [DeepChem](https://deepchem.io/) | library | Machine Learning; QSAR & Predictive Modelling; Generative Chemistry | Free / Open Source | — |
-| [GDB-17](https://gdb.unibe.ch/) | dataset | — | Free | CLI |
-| [GuacaMol](https://github.com/BenevolentAI/guacamol) | dataset | Generative Chemistry | Free | — |
-| [MOSES](https://github.com/molecularsets/moses) | dataset | Generative Chemistry | Free | — |
-| [PromptSMILES](https://github.com/compsciencelab/PromptSMILES) | library | Generative Chemistry; Scaffold Analysis | Free / Open Source | — |
+### B. Pharmacophore- and fragment-guided design
+
+| Tool | Practical use |
+|---|---|
+| [CReM-pharm](https://github.com/ci-lab-cz/crem-pharm) | Grows starting fragments to satisfy 3D pharmacophore features, with control over synthetic feasibility and fragment exploration. |
+| [Fragmenstein](https://github.com/matteoferla/Fragmenstein) | Merges or links crystallographic fragment hits and places follow-up molecules using their observed binding poses; requires suitable structural hit data. |
+
+### C. Synthesis-aware molecular generation
+
+| Tool | Practical use |
+|---|---|
+| [SyntheMol](https://github.com/swansonk14/SyntheMol) | Generates candidates from building blocks and reaction templates, guided by activity-prediction models and synthetic pathways. |
+| [RxnFlow](https://github.com/SeonghwanSeo/RxnFlow) | Uses generative flow networks and reaction templates to propose diverse, synthesis-aware molecules; the upstream v2 release includes a documented preparation and training workflow. |
+
+## Supporting evaluation resources
+
+| Resource | Practical use |
+|---|---|
+| [GenBench3D](https://github.com/bbaillif/genbench3d) | Evaluates 3D geometry and conformational plausibility of molecules generated in binding pockets. Some optional scoring backends require separate commercial software or reference data. |
+| [GuacaMol](https://github.com/BenevolentAI/guacamol) | Established benchmarks for distribution-learning and goal-directed molecular generation. |
+| [MOSES](https://github.com/molecularsets/moses) | Reference dataset and metrics for validity, uniqueness, novelty and diversity of generated molecules. |
 
 ---
+
+These tools generate hypotheses, not validated drug candidates. Define scoring objectives carefully, track seeds and model configurations, measure diversity and novelty, and independently check stereochemistry, strain, synthesizability, ADMET uncertainty and target-relevant activity. Synthesis-aware models depend on the building blocks and reaction templates supplied; access to commercial building-block collections may require separate terms. Benchmark scores are useful for method comparison but do not establish biological performance.
 
 [← Back to ChemIsFree Tools](../README.md)
