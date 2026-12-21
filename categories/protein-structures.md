@@ -38,7 +38,6 @@ Experimental and predicted protein structures, structure retrieval, and protein 
 | [Protenix](https://github.com/bytedance/Protenix) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [PyMOL Open-Source](https://www.pymol.org/) | Molecular Visualization; 3D Structure Analysis; Binding-Site Analysis | Free / Open Source | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion) | Protein & Peptide Design | Free / Open Source | — | — | registry-listed |
-| [RNAapt3D](https://rnaapt3d.medals.jp) | Molecular Dynamics; Protein Structure Prediction | Free | GUI / Web | — | registry-listed |
 | [RoseTTAFold](https://github.com/RosettaCommons/RoseTTAFold) | Protein Structure Prediction | Open Source | CLI | Linux | Curated Resource |
 | [RoseTTAFold All-Atom](https://github.com/baker-laboratory/RoseTTAFold-All-Atom) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [SWISS-MODEL](https://swissmodel.expasy.org) | Protein Preparation; Protein Structure Prediction | Free | GUI / Web | Web | registry-listed |
@@ -62,6 +61,7 @@ Experimental and predicted protein structures, structure retrieval, and protein 
 | [PDBj](https://pdbj.org/) | database | — | Free Web | CLI |
 | [PDBsum](https://www.ebi.ac.uk/thornton-srv/databases/pdbsum/) | database | — | Free Web | CLI |
 | [RCSB Protein Data Bank (PDB)](https://www.rcsb.org/) | database | Binding-Site Analysis; Protein Preparation; Molecular Visualization; 3D Structure Analysis; Structure Search | Free | GUI / Web |
+| [RNAapt3D](https://rnaapt3d.medals.jp) | database | Molecular Dynamics; Protein Structure Prediction | Free | GUI / Web |
 | [RPocket](http://zhaoserver.com.cn/RPocket/RPocket.html) | database | Molecular Docking; Structure-Based Virtual Screening; Protein Structure Prediction; Binding-Site Analysis | Free | GUI / Web |
 | [SAbDab / SAbPred](https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabdab/) | database | Protein & Peptide Design | Free | GUI / Web |
 | [SWISS-MODEL Repository](https://swissmodel.expasy.org/repository/) | database | — | Free Web | CLI |

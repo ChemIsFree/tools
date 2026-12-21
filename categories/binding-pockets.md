@@ -32,7 +32,7 @@ Identify and characterize ligand-binding sites, cavities, and pockets on macromo
 | [lacuna](https://github.com/mooreneural/lacuna) | Protein Preparation; Protein Structure Prediction; Binding-Site Analysis; Molecular Docking | Free / Open Source | — | — | registry-listed |
 | [MDpocket](https://github.com/Discngine/fpocket) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
 | [MIB2](http://bioinfo.cmu.edu.tw/MIB2/) | Binding-Site Analysis | Free | GUI / Web | Web | registry-listed |
-| [P2Rank](https://prankweb.cz/) | Binding-Site Analysis; Protein Preparation; Molecular Visualization | Free / Open Source | GUI / Web + CLI | Linux / Macos / Windows / Web | Curated Resource |
+| [P2Rank / PrankWeb](https://prankweb.cz/) | Binding-Site Analysis; Protein Preparation; Molecular Visualization | Free / Open Source | GUI / Web + CLI | Linux / Macos / Windows / Web | Curated Resource |
 | [PASSer](https://passer.smu.edu/) | Binding-Site Analysis; Molecular Dynamics; QSAR & Predictive Modelling | Free Web | — | — | registry-listed |
 | [PEP-SiteFinder](https://mobyle.rpbs.univ-paris-diderot.fr/cgi-bin/portal.py#forms::PEP-SiteFinder) | Binding-Site Analysis; Protein Structure Prediction; Quantum Chemistry | Free | GUI / Web | Web | registry-listed |
 | [PLIP (Protein-Ligand Interaction Profiler)](https://plip-tool.biotec.tu-dresden.de/plip-web/plip/index) | Binding-Site Analysis; Structure-Based Virtual Screening | Free | GUI / Web + CLI | Linux / Windows / Web / Other | Curated Resource |

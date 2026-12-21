@@ -19,7 +19,6 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 | [FastTargetPred](https://github.com/ludovicchaput/FastTargetPred) | Bioactivity Analysis; Compound Library Search; Chemical Data Analysis | Free / Open Source | GUI / Web | — | registry-listed |
 | [FTMap](https://ftmap.bu.edu/) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [GeneMANIA](https://genemania.org) | Target Assessment & Validation | Free | GUI / Web | Web | registry-listed |
-| [KLIFS](https://klifs.net) | Target Assessment & Validation; Binding-Site Analysis | Free | GUI / Web | Web | registry-listed |
 | [LigTMap](https://bidd.group/LigTMap/) | Target Assessment & Validation | Free | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [MolTarPred](http://moltarpred.marseille.inserm.fr/) | Target Assessment & Validation; Bioactivity Analysis | Free | GUI / Web | Web | Curated Resource |
 | [OmniPath](https://omnipathdb.org) | Target Assessment & Validation | Free / Open Source | — | — | registry-listed |
@@ -45,6 +44,7 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 | [DrugBank](https://go.drugbank.com/) | database | Target Assessment & Validation; Bioactivity Analysis; Clinical & Regulatory Evidence | Free | GUI / Web |
 | [GPCRdb](https://gpcrdb.org/) | database | Target Assessment & Validation; Bioactivity Analysis; Data Curation | Free | GUI / Web |
 | [IUPHAR/BPS Guide to Pharmacology (GtoPdb)](https://www.guidetopharmacology.org/) | database | Target Assessment & Validation; Bioactivity Analysis; Clinical & Regulatory Evidence | Free | GUI / Web |
+| [KLIFS](https://klifs.net) | database | Target Assessment & Validation; Binding-Site Analysis | Free | GUI / Web |
 | [Open Targets Genetics](https://github.com/opentargets) | database | Clinical & Regulatory Evidence | Free / Open Source | GUI / Web |
 | [Open Targets Platform](https://platform.opentargets.org/) | database | Target Assessment & Validation; Clinical & Regulatory Evidence; Data Curation | Free | GUI / Web |
 | [Therapeutic Target Database](https://db.idrblab.net/ttd/) | database | Target Assessment & Validation | Free | GUI / Web |
