@@ -126,20 +126,26 @@ domains:
       - stingallo
       - assayer-surfdock
       - assayer-targetdiff
+  cheminformatics:
+    tools:
+      - catalist
+      - datawarrior
+      - knime
+      - ketcher
+      - open-babel
+      - dimorphite-dl
+      - chembl-beaker
+      - assayer-opsin
   chemical-structures:
     tools:
       - catalist
-      - rdkit
+      - datawarrior
+      - knime
+      - ketcher
       - open-babel
-      - cdk
-      - assayer-datawarrior
-      - assayer-datamol
-      - assayer-molfeat
-      - assayer-rdkit-pypi
-      - assayer-chembl-structure-pipeline
-      - assayer-mordred
-      - assayer-rdkit-js
-      - molbloom
+      - dimorphite-dl
+      - chembl-beaker
+      - assayer-opsin
   de-novo-design:
     tools:
       - assayer-denoptim
