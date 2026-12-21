@@ -1908,6 +1908,102 @@ tools:
     according to the current interface. Separate predictions from measured data and inspect
     confidence/model endpoint information. The hosted service/API does not imply an open-source
     licence.
+- id: rxn-sandbox
+  name: RXN-Sandbox
+  description: Local, containerised reaction-prediction workspace for forward prediction, single-step retrosynthesis and multi-step retrosynthesis-tree generation using transformer models.
+  catalogue: app
+  domain:
+  - retrosynthesis
+  tasks:
+  - retrosynthesis
+  - reaction-prediction
+  - route-planning
+  category:
+  - chemical-reactions
+  - synthesis-planning
+  type: software
+  access:
+  - free
+  source_available: true
+  license: "Code licence not specified; model materials are distributed under OpenMDW-1.1"
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - notebook
+  - gui
+  languages:
+  - python
+  gpu: optional
+  installation:
+  - docker
+  - source
+  status: active
+  developers:
+  - RXN for Chemistry contributors
+  website: https://github.com/rxn4chemistry/rxn-sandbox
+  repository:
+  - https://github.com/rxn4chemistry/rxn-sandbox
+  documentation: https://github.com/rxn4chemistry/rxn-sandbox
+  citation: []
+  chemisfree_status: curated-resource
+  verification:
+    status: verified
+    last_checked: '2026-12-21'
+  notes: >-
+    Runs locally through Docker/Podman with CPU inference and optional NVIDIA GPU support.
+    Model materials use the OpenMDW-1.1 agreement, which permits use without charge; the
+    repository does not specify a separate licence for all application code. The models were
+    trained on 2025Q2 Pistachio data; users remain responsible for checking third-party rights.
+    Tree predictions can be computationally intensive.
+- id: retrobiocat
+  name: RetroBioCat
+  description: Web-based computer-aided synthesis planning for biocatalytic reactions and enzyme-mediated cascades, combining reaction rules with enzyme and substrate-specificity information.
+  catalogue: app
+  domain:
+  - retrosynthesis
+  tasks:
+  - retrosynthesis
+  - route-planning
+  - biocatalysis
+  category:
+  - biocatalysis
+  - synthesis-planning
+  type: web-tool
+  access:
+  - free-web
+  - open-source
+  source_available: true
+  license: "MIT for the application code; verify terms for hosted reaction, enzyme and literature data separately"
+  platforms:
+  - web
+  interface:
+  - web
+  languages:
+  - python
+  gpu: not-required
+  installation:
+  - web
+  - source
+  status: active
+  developers:
+  - RetroBioCat contributors
+  website: https://retrobiocat.com/
+  repository:
+  - https://github.com/willfinnigan/retrobiocat
+  documentation: https://retrobiocat.com/retrosynthesis_help
+  citation:
+  - https://doi.org/10.1038/s41929-020-00556-z
+  chemisfree_status: curated-resource
+  verification:
+    status: verified
+    last_checked: '2026-12-21'
+  notes: >-
+    The hosted service is openly available. This is a specialist biocatalytic planner, not a
+    general-purpose small-molecule retrosynthesis engine. Local deployments require database
+    services and separately obtained reaction/enzyme data.
+
 - id: aizynthfinder
   name: AiZynthFinder
   description: Open-source retrosynthetic planning tool that uses neural-network-guided Monte Carlo tree search to propose routes from target molecules toward purchasable building blocks.
