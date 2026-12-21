@@ -1,64 +1,36 @@
 # Molecular Dynamics
 
-A curated set of practical tools for setting up, running and analysing biomolecular simulations, including enhanced sampling and binding free-energy workflows.
+Molecular simulations, trajectory analysis, and free-energy calculations.
 
 ---
 
 ## Applications
 
-### A. Simulation engines and workflow automation
-
-| Tool | Primary use |
-|---|---|
-| [GROMACS](https://www.gromacs.org/) | High-performance biomolecular molecular-dynamics simulations and trajectory handling. |
-| [NAMD](https://www.ks.uiuc.edu/Research/namd/) | Parallel MD simulations of large biomolecular systems. |
-| [AmberTools](https://ambermd.org/AmberTools.php) | Simulation preparation and analysis utilities across the AMBER ecosystem. |
-| [OpenMM](https://openmm.org/) | Programmable MD engine and Python toolkit for custom simulations. |
-| [CHAPERONg](https://github.com/abeebyekeen/CHAPERONg) | Guided GROMACS-based simulation and analysis workflows. |
-| [BioBB Workflows](https://github.com/bioexcel/biobb_workflows) | Reproducible, modular biomolecular modelling and simulation pipelines. |
-| [QwikMD](https://www.ks.uiuc.edu/Research/vmd/plugins/qwikmd/) | Guided preparation and execution of simulations through the VMD/NAMD ecosystem. |
-
-### B. System preparation and ligand parameterization
-
-| Tool | Primary use |
-|---|---|
-| [CHARMM-GUI](https://www.charmm-gui.org/) | Web-based preparation of biomolecular systems and simulation inputs. |
-| [ACPYPE](https://github.com/alanwilter/acpype) | Generation of AMBER/GROMACS topology files for small molecules. |
-| [CGenFF](https://cgenff.umaryland.edu/) | CHARMM-compatible atom typing and parameters for drug-like molecules. |
-| [LigParGen](https://zarbi.chem.yale.edu/ligpargen/) | OPLS-compatible parameters and simulation files for small molecules. |
-| [Espaloma](https://github.com/choderalab/espaloma) | Machine-learning force-field parameterization for molecular mechanics. |
-| [OpenMMDL](https://github.com/wolberlab/OpenMMDL) | OpenMM workflows for preparing and analysing ligand-bound biomolecular simulations. |
-| [Packmol](https://github.com/m3g/packmol) | Construction of initial molecular configurations for simulations. |
-
-### C. Trajectory analysis and visualization
-
-| Tool | Primary use |
-|---|---|
-| [VMD — Visual Molecular Dynamics](https://www.ks.uiuc.edu/Research/vmd/) | Visualization and analysis of biomolecular structures and trajectories. |
-| [cpptraj / pytraj](https://ambermd.org/AmberTools.php) | AMBER trajectory processing and analysis through command-line and Python interfaces. |
-| [ProLIF](https://github.com/chemosim-lab/prolif) | Protein–ligand interaction fingerprints from simulation trajectories. |
-| [MDANCE](https://github.com/mqcomplab/MDANCE) | Efficient trajectory clustering, frame comparison and pathway analysis. |
-
-### D. Enhanced sampling and free-energy calculations
-
-| Tool | Primary use |
-|---|---|
-| [PLUMED](https://www.plumed.org/) | Enhanced sampling, collective variables and free-energy analysis with supported MD engines. |
-| [OpenFE](https://openfree.energy/) | Reproducible alchemical free-energy calculations for molecular binding and relative ligand comparisons. |
-| [gmx_MMPBSA](https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA) | MM/PBSA and MM/GBSA post-processing for GROMACS trajectories. |
-| [MMPBSA.py](https://ambermd.org/AmberTools.php) | AMBER end-state MM/PBSA and MM/GBSA calculations. |
-
-## Supporting libraries
-
-| Resource | Primary use |
-|---|---|
-| [MDAnalysis](https://www.mdanalysis.org/) | Python framework for manipulating and analysing trajectories from multiple MD engines. |
-| [Open Force Field (Sage)](https://openforcefield.org/) | Open small-molecule force-field parameters and tooling. |
-| [PyMBAR](https://github.com/choderalab/pymbar) | Multistate Bennett acceptance ratio and free-energy estimation. |
-| [deeptime](https://deeptime-ml.github.io/) | Statistical analysis, Markov state models and machine-learning methods for dynamical systems. |
+| Application | Tasks | Access | Interface | Platforms | Status |
+|---|---|---|---|---|---|
+| [ACPYPE](https://github.com/alanwilter/acpype) | Molecular Dynamics | Free | CLI | Linux / Macos | Curated Resource |
+| [AmberTools](https://ambermd.org/AmberTools.php) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [BioBB Workflows](https://github.com/bioexcel/biobb_workflows) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [CGenFF](https://cgenff.umaryland.edu/) | — | Free Web | GUI / Web | Web | Curated Resource |
+| [CHAPERONg](https://abeebyekeen.com/chaperong-online/) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [CHARMM-GUI](https://www.charmm-gui.org/) | Molecular Dynamics | Free Web | GUI / Web | Web | Curated Resource |
+| [cpptraj / pytraj](https://ambermd.org/AmberTools.php) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [Espaloma](https://github.com/choderalab/espaloma) | Molecular Dynamics | Free | — | Linux / Macos | Curated Resource |
+| [gmx_MMPBSA](https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA) | Free-Energy Calculations; Molecular Dynamics; Trajectory Analysis | Free / Open Source | CLI | Linux | Curated Resource |
+| [GROMACS](https://www.gromacs.org/) | Molecular Dynamics; Trajectory Analysis; Free-Energy Calculations; Pipeline Execution | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [LigParGen](https://zarbi.chem.yale.edu/ligpargen/) | — | Free Web | GUI / Web | Web | Curated Resource |
+| [MDANCE](https://github.com/mqcomplab/MDANCE) | Molecular Dynamics | Free / Open Source | — | — | registry-listed |
+| [MMPBSA.py](https://ambermd.org/AmberTools.php) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [NAMD](https://www.ks.uiuc.edu/Research/namd/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [OpenFE](https://openfree.energy/) | Free-Energy Calculations; Molecular Dynamics; Pipeline Execution | Free / Open Source | CLI | Linux | Curated Resource |
+| [OpenMM](https://openmm.org/) | Molecular Dynamics | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [OpenMMDL](https://github.com/wolberlab/OpenMMDL) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [packmol](https://github.com/m3g/packmol) | Molecular Dynamics | Free / Open Source | — | — | registry-listed |
+| [PLUMED](https://www.plumed.org/) | Molecular Dynamics | Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [ProLIF](https://prolif.readthedocs.io/) | Interaction Analysis; Data Curation; Chemical Data Analysis; Pipeline Execution | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [QwikMD](https://www.ks.uiuc.edu/Research/vmd/plugins/qwikmd/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
+| [VMD — Visual Molecular Dynamics](https://www.ks.uiuc.edu/Research/vmd/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 
 ---
-
-MD is computationally demanding: define the scientific question first, validate the force field and system preparation, and assess equilibration, sampling and replicate consistency. MM/PBSA or MM/GBSA estimates are approximate end-state methods and should not be presented as rigorous binding free energies.
 
 [← Back to ChemIsFree Tools](../README.md)
