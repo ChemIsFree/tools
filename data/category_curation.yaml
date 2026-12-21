@@ -880,6 +880,8 @@ category_curation:
       type: library
 
     - names: [OpenMM]
+      replace_categories: true
+      categories: [molecular-dynamics]
       catalogue: app
       type: software
       clear_resource_type: true
