@@ -1,64 +1,57 @@
 # Ligand-Based and QSAR
 
-Learn from known compounds, bioactivity measurements, pharmacophores, and ligand-based predictions.
+Use known compounds, measured activity and molecular properties to build predictive models, explore structure–activity relationships, and search for related ligands.
+
+The shortlist focuses on usable QSAR workflows and ligand-based screening applications. Supporting machine-learning libraries, data sources and validation resources are listed separately.
 
 ---
 
 ## Applications
 
-| Application | Tasks | Access | Interface | Platforms | Status |
-|---|---|---|---|---|---|
-| [AIMSim](https://github.com/ersilia-os/aimsim) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [Align-it](https://www.openbabel.org/) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [BR-SAScore](https://pypi.org/project/BRSAScore/) | Synthetic Route Planning; QSAR & Predictive Modelling | Free | CLI | Linux / Windows | Curated Resource |
-| [chemfp](https://chemfp.com/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [ChemLint](https://github.com/molML/ChemLint) | Structure Conversion; Structure Search; Chemical Data Analysis; Machine Learning; Workflow Construction | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [Chemprop](https://github.com/chemprop/chemprop) | QSAR & Predictive Modelling | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [CReM-pharm](https://github.com/ci-lab-cz/crem-pharm) | Generative Chemistry; Pharmacophore Modelling | Free / Open Source | CLI | Linux | Curated Resource |
-| [DataSAIL](https://github.com/kalininalab/DataSAIL) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [DataWarrior](https://openmolecules.org/datawarrior/) | Bioactivity Analysis; Data Curation; Chemical Data Analysis; Molecular Descriptors & Properties; Scaffold Analysis; QSAR & Predictive Modelling; Structure Conversion; Molecular Visualization | Free / Open Source | GUI / Web | Linux / Macos / Windows / Desktop | Curated Resource |
-| [Fragmenstein](https://github.com/matteoferla/Fragmenstein) | Generative Chemistry; Pharmacophore Modelling; Scaffold Analysis; Structure-Based Virtual Screening; Structure Conversion | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [KNIME Analytics Platform](https://www.knime.com/) | Chemical Data Analysis; Machine Learning; Workflow Construction; Pipeline Execution | Free / Open Source | GUI / Web | Linux / Macos / Windows | Curated Resource |
-| [LIGSIFT](https://pubs.acs.org/doi/10.1021/ci200060s) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [LS-align](https://zhanggroup.org/LS-align/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [MolVE](https://github.com/drigoni/MolVE) | Chemical Data Analysis; Molecular Visualization; Machine Learning; Workflow Construction | Free / Open Source | GUI / Web | Linux | Curated Resource |
-| [OCHEM](https://ochem.eu/) | — | Free Web | GUI / Web | Web | Curated Resource |
-| [Open Drug Discovery Toolkit (ODDT)](https://oddt.readthedocs.io/) | Interaction Analysis; Molecular Docking; Structure-Based Virtual Screening; Bioactivity Analysis; Data Curation | Free / Open Source | — | Linux / Macos / Windows | Curated Resource |
-| [Open3DQSAR](https://sourceforge.net/projects/open3dqsar/) | QSAR & Predictive Modelling; Molecular Descriptors & Properties | Free / Open Source | GUI / Web + CLI | Linux / Windows | Curated Resource |
-| [OptiPharm](https://github.com/Supercomputacion-Algoritmos/OptiPharm) | — | — | CLI | Linux / Macos / Windows | Curated Resource |
-| [PaDEL-Descriptor](http://www.yapcwsoft.com/dd/padeldescriptor/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [PharmaGist](https://bioinfo3d.cs.tau.ac.il/PharmaGist/) | — | Free Web | GUI / Web | Web | Curated Resource |
-| [Pharmit](https://pharmit.csb.pitt.edu/) | Pharmacophore Modelling; Ligand-Based Virtual Screening; Compound Library Search | Free | GUI / Web | Web | Curated Resource |
-| [QSARtuna](https://github.com/MolecularAI/QSARtuna) | QSAR & Predictive Modelling | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [REINVENT4](https://github.com/MolecularAI/REINVENT4) | Generative Chemistry; Scaffold Analysis; Chemical Space Analysis | Free / Open Source | CLI | Linux | Curated Resource |
-| [SHAFTS](https://www.lilab-ecust.cn/chemmapper/downloadform.html) | Ligand-Based Virtual Screening; Pharmacophore Modelling | Free | GUI / Web | Windows | Curated Resource |
-| [Shape-it](https://www.openbabel.org/) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [SwissSimilarity](https://www.swisssimilarity.ch/) | — | Free Web | GUI / Web | Web | Curated Resource |
-| [VEGA QSAR](https://www.vegahub.eu/download/vega-qsar-download/) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-| [WEGA](http://www.csbio.sjtu.edu.cn/bioinf/WEGA/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-| [ZINCPharmer](https://zincpharmer.csb.pitt.edu/) | — | Free Web | GUI / Web | Web | Curated Resource |
+### QSAR model development and prediction
+
+| Application | Main use | Access | Interface |
+|---|---|---|---|
+| [QSARtuna](https://github.com/MolecularAI/QSARtuna) | Automated descriptor/model selection and hyperparameter optimisation for QSAR/QSPR | Free / Open source (Apache-2.0) | Python / CLI |
+| [Chemprop](https://github.com/chemprop/chemprop) | Molecular graph message-passing models for property and activity prediction | Free / Open source (MIT) | Python / CLI |
+| [QSPRpred](https://github.com/CDDLeiden/QSPRpred) | Reproducible QSAR/QSPR model building with descriptor and machine-learning integrations | Free / Open source (MIT) | Python / CLI |
+| [OCHEM](https://ochem.eu/) | Hosted chemical data environment for QSAR model development, application and molecular-property prediction | Free web; non-commercial terms apply | Web |
+| [VEGA QSAR](https://www.vegahub.eu/download/vega-qsar-download/) | Applying curated models for toxicological, ecotoxicological and environmental/physicochemical endpoints | Free / Open source (GPL-3.0) | Local application |
+
+**Scope notes:** OCHEM's hosted software terms restrict use to non-commercial purposes; model and dataset terms can differ. VEGA is most useful for its defined toxicological/environmental model domains, not as a general predictor of target potency. For every model, inspect the endpoint definition, training domain, applicability domain and reliability information.
+
+### Ligand similarity and virtual screening
+
+| Application | Main use | Access | Interface |
+|---|---|---|---|
+| [Pharmit](https://pharmit.csb.pitt.edu/) | Pharmacophore, shape, substructure and similarity-based search of compound libraries | Free web service | Web |
+| [SwissSimilarity](https://www.swisssimilarity.ch/) | Ligand-based virtual screening using fingerprints, shape and pharmacophore similarity | Free web service | Web |
+
+Library availability and data versions can change. In particular, check the selected collection and version before interpreting a screening result. Pharmit's repository metadata and README describe different licence combinations depending on build dependencies; verify the terms for the distribution used.
+
+### SAR and activity exploration
+
+| Application | Main use | Access | Interface |
+|---|---|---|---|
+| [DataWarrior](https://openmolecules.org/datawarrior/) | Interactive compound and bioactivity analysis, descriptor/property exploration and chemical-space visualisation | Free / Open source (GPL-3.0) | Desktop GUI |
+
+---
 
 ## Supporting Resources
 
-| Resource | Type | Tasks | Access | Interface |
-|---|---|---|---|---|
-| [Binding MOAD](https://bindingmoad.org/) | database | — | Free Web | CLI |
-| [ChEMBL](https://www.ebi.ac.uk/chembl/) | database | Bioactivity Analysis; Data Curation | Free | GUI / Web |
-| [D3R / CSAR Datasets](https://drugdesigndata.org/) | dataset | — | Free Web | CLI |
-| [DeepChem](https://deepchem.io/) | library | Machine Learning; QSAR & Predictive Modelling; Generative Chemistry | Free / Open Source | — |
-| [DEKOIS 2.0](https://www.dekois.com/) | dataset | — | Free Web | CLI |
-| [Enamine REAL](https://enamine.net/compound-collections/real-compounds) | database | Compound Library Search; Ligand-Based Virtual Screening; Inventory Management | Free | GUI / Web |
-| [molbloom](https://github.com/whitead/molbloom) | library | Compound Library Search; Ligand-Based Virtual Screening; Structure Search | Free / Open Source | CLI |
-| [MUV — Maximum Unbiased Validation](https://pubchem.ncbi.nlm.nih.gov/) | dataset | — | Free Web | CLI |
-| [PDBbind](http://www.pdbbind.org.cn/) | dataset | — | Free | CLI |
-| [Pharos](https://pharos.nih.gov/) | database | Target Assessment & Validation; Bioactivity Analysis; Data Curation | Free | GUI / Web |
-| [PromptSMILES](https://github.com/compsciencelab/PromptSMILES) | library | Generative Chemistry; Scaffold Analysis | Free / Open Source | — |
-| [PubChem](https://pubchem.ncbi.nlm.nih.gov/) | database | Molecular Descriptors & Properties; Structure Search; Bioactivity Analysis | Free | GUI / Web |
-| [PubChem BioAssay](https://pubchem.ncbi.nlm.nih.gov/) | database | — | Free Web | CLI |
-| [scikit-learn](https://scikit-learn.org/) | library | QSAR & Predictive Modelling | Open Source | — |
-| [Therapeutics Data Commons (TDC)](https://tdcommons.ai/) | library | Benchmarks & Datasets; Machine Learning; QSAR & Predictive Modelling; ADME Prediction; Toxicity Prediction; Bioactivity Analysis | Free / Open Source | — |
-| [Virtual Screening Validation Resources](https://github.com/gkxiao/virtual-screening-validation) | educational | — | Free | GUI / Web |
-| [ZINC](https://zinc.docking.org/) | database | Ligand-Based Virtual Screening; Structure-Based Virtual Screening | Free | GUI / Web |
+| Resource | Type | Main use |
+|---|---|---|
+| [ChEMBL](https://www.ebi.ac.uk/chembl/) | Database | Curated bioactivity measurements and assay information |
+| [PubChem](https://pubchem.ncbi.nlm.nih.gov/) | Database | Chemical structures, properties and bioassay records |
+| [QsarDB](https://qsardb.org/) | Model/database repository | FAIR QSAR/QSPR data, model archives and QMRF documentation |
+| [MoleculeNet](https://moleculenet.org/) | Dataset collection | Benchmark datasets for molecular machine-learning tasks |
+| [Therapeutics Data Commons (TDC)](https://tdcommons.ai/) | Dataset and benchmark library | Standardised therapeutic machine-learning tasks and evaluation datasets |
+| [DataSAIL](https://github.com/kalininalab/DataSAIL) | Python library / CLI | Similarity-aware data splitting to reduce chemical-series leakage in model evaluation |
+| [DeepChem](https://deepchem.io/) | Machine-learning library | Drug-discovery datasets, featurizers and predictive modelling utilities |
+| [molfeat](https://github.com/datamol-io/molfeat) | Feature-generation library | Molecular descriptors and fingerprints for machine learning |
+| [RDKit](https://www.rdkit.org/) | Cheminformatics library | Molecular structures, descriptors, fingerprints and data processing |
+
+**Model evaluation reminder:** random train/test splits can overestimate performance when close analogues occur in both sets. Use scaffold- or similarity-aware splits where appropriate, preserve assay provenance and units, and validate predictions experimentally.
 
 ---
 
