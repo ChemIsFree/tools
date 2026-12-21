@@ -258,18 +258,12 @@ domains:
       - assayer-open-systems-pharmacology-pk-sim-mobi
   synthesis-reaction-design:
     tools:
-      - synthemol
-      - assayer-aizynthfinder
-      - assayer-molecular-transformer
-      - assayer-rxnmapper
-      - assayer-rxn-insight
-      - assayer-rxn-ebm
-      - assayer-retropath-rl
-      - assayer-rp2paths
-      - assayer-reactionclassifier
-      - assayer-autode
-      - assayer-xtb-grimme-lab
-      - assayer-psi4
+      - aizynthfinder
+      - assayer-askcos
+      - assayer-synplanner
+      - rxn-sandbox
+      - assayer-ibm-rxn-for-chemistry
+      - retrobiocat
   data-analysis:
     tools:
       - chembl
