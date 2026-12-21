@@ -1,6 +1,154 @@
 # Category-specific curation of the public catalogue.
 # Categories not listed here continue to use their normal taxonomy assignments.
 category_curation:
+  # The Structure-Based category is an explicit editorial shortlist. Broad registry tags do not qualify an entry by themselves.
+  structure-based:
+    keep:
+      - "AlphaFold Server"
+      - "ColabFold"
+      - "SWISS-MODEL"
+      - "PDBFixer"
+      - "PDB2PQR / APBS"
+      - "PROPKA"
+      - "Meeko"
+      - "CheckMyMetal"
+      - "P2Rank / PrankWeb"
+      - "fpocket"
+      - "ProteinsPlus / DoGSiteScorer"
+      - "FTMap"
+      - "CavityPlus"
+      - "lacuna"
+      - "PocketMiner"
+      - "DeepPocket"
+      - "AutoDock Vina"
+      - "GNINA"
+      - "DOCK 6"
+      - "AutoDock-GPU"
+      - "Uni-Dock"
+      - "DockThor"
+      - "CB-Dock3"
+      - "SwissDock"
+      - "PyRx"
+      - "VirtualFlow"
+      - "DockM8"
+      - "Pharmit"
+      - "DiffDock"
+      - "FlowDock"
+      - "DynamicBind"
+      - "Protenix-Dock"
+      - "PocketVina"
+      - "FlexAID"
+      - "MetalDock"
+      - "Fragmenstein"
+      - "FragPELE"
+      - "Pocket2Mol"
+      - "DiffSBDD"
+      - "TargetDiff"
+      - "PocketFlow"
+      - "MolCRAFT"
+      - "CReM-dock"
+      - "PLIP"
+      - "ProLIF"
+      - "PoseBusters"
+      - "PoseCheck"
+      - "Ringtail"
+      - "Open Drug Discovery Toolkit (ODDT)"
+      - "DockingPie"
+    resources:
+      - "ProBiS-Dock Database"
+      - "ATLAS"
+      - "ZINC"
+      - "PrePCI"
+      - "ProxyBind"
+      - "SuperNatural 3.0"
+      - "RCSB Protein Data Bank (PDB)"
+      - "AlphaFold Protein Structure Database"
+      - "GPCRdb"
+      - "KLIFS"
+      - "BioLiP2"
+      - "ConSurf-DB"
+      - "ZincBind"
+      - "MetalPDB"
+      - "CavitySpace"
+      - "HProteome-BSite"
+      - "MOAD"
+      - "PDEStrIAn"
+      - "RPocket"
+      - "SAbDab / SAbPred"
+      - "CovPDB"
+      - "PLBD"
+      - "RNAapt3D"
+      - "PSnpBind"
+      - "Astex Diverse Set"
+      - "BigBind"
+      - "CASF-2016"
+      - "CrossDocked2020"
+      - "D3R / CSAR Datasets"
+      - "DEKOIS 2.0"
+      - "LIT-PCBA"
+      - "PDBbind"
+      - "PLINDER"
+      - "PoseBench"
+    subcategories:
+      protein-structure-preparation-target-modelling:
+      - "AlphaFold Server"
+      - "ColabFold"
+      - "SWISS-MODEL"
+      - "PDBFixer"
+      - "PDB2PQR / APBS"
+      - "PROPKA"
+      - "Meeko"
+      - "CheckMyMetal"
+      binding-site-pocket-identification:
+      - "P2Rank / PrankWeb"
+      - "fpocket"
+      - "ProteinsPlus / DoGSiteScorer"
+      - "FTMap"
+      - "CavityPlus"
+      - "lacuna"
+      - "PocketMiner"
+      - "DeepPocket"
+      molecular-docking-virtual-screening:
+      - "AutoDock Vina"
+      - "GNINA"
+      - "DOCK 6"
+      - "AutoDock-GPU"
+      - "Uni-Dock"
+      - "DockThor"
+      - "CB-Dock3"
+      - "SwissDock"
+      - "PyRx"
+      - "VirtualFlow"
+      - "DockM8"
+      - "Pharmit"
+      - "DiffDock"
+      - "FlowDock"
+      - "DynamicBind"
+      - "Protenix-Dock"
+      - "PocketVina"
+      - "FlexAID"
+      - "MetalDock"
+      fragment-based-generative-design:
+      - "Fragmenstein"
+      - "FragPELE"
+      - "Pocket2Mol"
+      - "DiffSBDD"
+      - "TargetDiff"
+      - "PocketFlow"
+      - "MolCRAFT"
+      - "CReM-dock"
+      interaction-analysis-pose-validation:
+      - "PLIP"
+      - "ProLIF"
+      - "PoseBusters"
+      - "PoseCheck"
+      - "Ringtail"
+      - "Open Drug Discovery Toolkit (ODDT)"
+      - "DockingPie"
+
+  # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
+  exclude_registry:
+    - "ZINC22"
   target-identification:
     keep:
       - "canSAR"
@@ -221,6 +369,75 @@ category_curation:
       - "ZincBind"
 
   record_overrides:
+    # Structure-Based editorial corrections and resource classification.
+    - names: [P2Rank]
+      name: "P2Rank / PrankWeb"
+      website: https://prankweb.cz/
+      repository: https://github.com/rdk/p2rank
+      documentation: https://prankweb.cz/
+      description: "P2Rank predicts ligand-binding pockets from protein structures; PrankWeb provides its accessible web interface and pocket visualisation."
+
+    - names: [ZINC]
+      name: "ZINC"
+      catalogue: resource
+      resource_type: database
+      type: database
+      website: https://cartblanche22.docking.org/
+      documentation: https://wiki.docking.org/index.php/ZINC
+      notes: "The current ZINC22 portal provides purchasable and make-on-demand compounds prepared for virtual screening. This is the single maintained ZINC entry in the catalogue."
+
+    - names: [SwissDock]
+      catalogue: app
+      type: web-tool
+      clear_resource_type: true
+      access: [free-web]
+      source_available: false
+      interface: [web]
+      license: "Hosted web service; no open-source software licence is inferred."
+
+    - names: [PoseBusters, PoseCheck]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      access: [free]
+      source_available: true
+      license: "Not verified; public source repository, but an open-source licence has not been verified in this catalogue."
+
+    - names: [Ringtail]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+
+    - names: [Consent]
+      replace_categories: true
+      categories: [ligand-based-qsar]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      notes: "Software for ligand-based virtual screening using consensus queries; it is not a database."
+
+    - names: [DDAP]
+      replace_categories: true
+      categories: [cheminformatics]
+      catalogue: app
+      type: software
+      clear_resource_type: true
+      notes: "A computational prediction tool for docking-domain affinity and biosynthetic pathways; it is not a database."
+
+    - names: [RCSB PDB, RCSB Protein Data Bank (PDB), AlphaFold Protein Structure DB, AlphaFold Protein Structure Database, GPCRdb, KLIFS, BioLiP2, ConSurf-DB, ZincBind, MetalPDB, CavitySpace, HProteome-BSite, MOAD, Binding MOAD, PDEStrIAn, RPocket, SAbDab / SAbPred, CovPDB, PLBD, RNAapt3D, PSnpBind]
+      add_categories: [libraries-datasets]
+      catalogue: resource
+      resource_type: database
+      type: database
+      source_available: false
+
+    - names: [Astex Diverse Set, BigBind, CASF-2016, CrossDocked2020, D3R / CSAR Datasets, DEKOIS 2.0, LIT-PCBA, PDBbind, PLINDER, PoseBench]
+      add_categories: [libraries-datasets]
+      catalogue: resource
+      resource_type: dataset
+      type: dataset
+      source_available: false
+
     - names: [BREEZE]
       replace_categories: true
       categories: [visualization]
