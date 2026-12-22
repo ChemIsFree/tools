@@ -425,9 +425,9 @@ def main():
                         ("Supporting datasets and libraries", subcategory_id.replace("-", " ").title()),
                     )
                     if parent != current_parent:
-                        output.append(f"\\n## {parent}\\n")
+                        output.append(f"\n## {parent}\n")
                         current_parent = parent
-                    output.append(f"\\n### {heading}\\n")
+                    output.append(f"\n### {heading}\n")
                     output.append("| Resource | Type | Primary use | Access | Licence |")
                     output.append("|---|---|---|---|---|")
 
@@ -457,11 +457,11 @@ def main():
                         )
 
                 output.append(
-                    "\\n**Data use:** Availability does not imply unrestricted reuse. Check the original "
+                    "\n**Data use:** Availability does not imply unrestricted reuse. Check the original "
                     "source licence, redistribution terms, provenance, assay units and conditions, "
                     "dataset version, and train/test leakage before modelling or publication. "
                     "Predicted structures, experimental archives, vendor catalogues and curated "
-                    "benchmark sets are not interchangeable.\\n"
+                    "benchmark sets are not interchangeable.\n"
                 )
             else:
                 output.append("\\n## Supporting Resources\\n")
