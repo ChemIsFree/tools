@@ -13930,7 +13930,7 @@ tools:
 
 - id: iupac-name
   name: "iupac-name"
-  description: Browser-based bidirectional chemical nomenclature tool: draw a structure to obtain a name or enter a chemical name to reconstruct its structure, with atom numbering and rule explanations.
+  description: "Browser-based bidirectional chemical nomenclature tool: draw a structure to obtain a name or enter a chemical name to reconstruct its structure, with atom numbering and rule explanations."
   catalogue: app
   domain:
   - nomenclature-format-conversion
