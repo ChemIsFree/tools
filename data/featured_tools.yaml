@@ -126,6 +126,16 @@ domains:
       - stingallo
       - assayer-surfdock
       - assayer-targetdiff
+  nomenclature-format-conversion:
+    tools:
+      - catalist
+      - assayer-opsin
+      - nci-chemical-identifier-resolver
+      - orthonym
+      - openclatura
+      - iupac-name
+      - open-babel
+      - pubchem-identifier-exchange
   cheminformatics:
     tools:
       - catalist
