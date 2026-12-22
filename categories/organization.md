@@ -17,7 +17,9 @@ Manage compounds, inventories, experiments, computing resources, and reproducibl
 | [KNIME Analytics Platform](https://www.knime.com/) | Workflow Construction And Orchestration | Chemical Data Analysis; Machine Learning; Workflow Construction; Pipeline Execution | Free / Open Source | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [Nextflow](https://www.nextflow.io/) | Workflow Construction And Orchestration | Workflow Construction | Open Source | CLI | Linux / Macos / Windows | Curated Resource |
 | [Zenodo](https://zenodo.org/) | Research Data Repositories And Archiving | Research Computing & Infrastructure | Free Web | GUI / Web | Web | Curated Resource |
-\n## Supporting Resources\n
+
+## Supporting Resources
+
 | Resource | Workflow area | Type | Primary use | Access | Licence |
 |---|---|---|---|---|---|
 | [Chemotion Repository](https://www.chemotion-repository.net/) | Research Data Repositories And Archiving | database | Repository for chemistry samples, reactions and associated research data with structured metadata and deposition workflows. | Free Web / Open Source | AGPL-3.0-or-later for the repository software; deposited data terms depend on each record |
