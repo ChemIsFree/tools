@@ -13887,4 +13887,181 @@ tools:
     status: verified
     last_checked: 2026-12-22
   notes: Runs the naming engine in the browser; usable offline after the page has loaded. The hosted tool's software licence is not explicitly stated.
-
+- id: papyrus
+  name: Papyrus
+  description: Large, curated and standardised small-molecule bioactivity dataset aggregated from multiple public sources for QSAR and proteochemometric modelling.
+  catalogue: resource
+  resource_type: dataset
+  domain:
+  - libraries-datasets
+  tasks:
+  - bioactivity-analysis
+  - qsar
+  - benchmarks-datasets
+  category:
+  - data-and-databases
+  - machine-learning
+  - drug-discovery
+  type: dataset
+  access:
+  - free
+  source_available: false
+  license: CC BY-SA 4.0
+  platforms:
+  - web
+  - file
+  interface:
+  - file
+  languages: []
+  gpu: not-required
+  installation:
+  - web
+  status: active
+  developers:
+  - Leiden Academic Centre for Drug Research
+  website: https://data.4tu.nl/articles/dataset/Papyrus_-_A_large_scale_curated_dataset_aimed_at_bioactivity_predictions/16896406
+  repository:
+  - https://github.com/CDDLeiden/Papyrus-scripts
+  documentation: https://doi.org/10.1186/s13321-022-00672-x
+  citation:
+  - https://doi.org/10.1186/s13321-022-00672-x
+  chemisfree_status: curated-resource
+  notes: >-
+    A pre-standardised bioactivity dataset for QSAR and proteochemometric modelling.
+    Dataset releases are CC BY-SA 4.0; the accompanying Python scripts have a separate
+    MIT licence. Check the release/version and source data provenance before reuse.
+- id: b3db
+  name: B3DB
+  description: Curated blood-brain barrier dataset containing molecular structures and experimentally derived BBB permeability labels for machine-learning research.
+  catalogue: resource
+  resource_type: dataset
+  domain:
+  - libraries-datasets
+  - admet-prediction
+  tasks:
+  - adme
+  - permeability
+  - benchmarks-datasets
+  category:
+  - data-and-databases
+  - machine-learning
+  - drug-discovery
+  type: dataset
+  access:
+  - free
+  - open-source
+  source_available: true
+  license: CC0-1.0
+  platforms:
+  - linux
+  - macos
+  - windows
+  - web
+  interface:
+  - file
+  - python
+  languages:
+  - python
+  gpu: not-required
+  installation:
+  - pip
+  - source
+  status: active
+  developers:
+  - Theochem
+  website: https://github.com/theochem/B3DB
+  repository:
+  - https://github.com/theochem/B3DB
+  documentation: https://github.com/theochem/B3DB
+  citation:
+  - https://doi.org/10.1186/s13321-021-00511-5
+  chemisfree_status: curated-resource
+  notes: >-
+    BBB permeability labels are valuable for ADMET model development, but endpoint
+    definitions, units and experimental provenance should be reviewed before combining
+    records or comparing model performance.
+- id: lit-pcba
+  name: LIT-PCBA
+  description: Literature-derived, large-scale protein-target screening benchmark with experimentally confirmed active and inactive compounds for evaluating virtual-screening methods.
+  catalogue: resource
+  resource_type: dataset
+  domain:
+  - libraries-datasets
+  - structure-based
+  - ligand-based-qsar
+  tasks:
+  - benchmarks-datasets
+  - structure-based-screening
+  - ligand-based-screening
+  category:
+  - data-and-databases
+  - drug-discovery
+  type: dataset
+  access:
+  - free
+  source_available: false
+  license: Not specified
+  platforms:
+  - web
+  - file
+  interface:
+  - file
+  languages: []
+  gpu: not-required
+  installation:
+  - web
+  status: active
+  developers:
+  - University of Strasbourg contributors
+  website: https://lab.drugdesign.unistra.fr/datasets/lit-pcba/
+  repository: []
+  documentation: https://doi.org/10.1021/acs.jcim.0c00155
+  citation:
+  - https://doi.org/10.1021/acs.jcim.0c00155
+  chemisfree_status: curated-resource
+  notes: >-
+    Useful for retrospective virtual-screening assessment with challenging, experimentally
+    confirmed inactive compounds. Verify the source material and reuse terms for each release;
+    no explicit dataset licence was confirmed here.
+- id: posebusters-benchmark
+  name: PoseBusters Benchmark
+  description: Reference set of experimentally determined protein-ligand complexes used to assess the physical validity and generalisation of predicted docking poses.
+  catalogue: resource
+  resource_type: dataset
+  domain:
+  - libraries-datasets
+  - structure-based
+  tasks:
+  - benchmarks-datasets
+  - structure-based-screening
+  category:
+  - data-and-databases
+  - drug-discovery
+  type: dataset
+  access:
+  - free
+  source_available: false
+  license: CC BY 4.0
+  platforms:
+  - web
+  - file
+  interface:
+  - file
+  languages: []
+  gpu: not-required
+  installation:
+  - web
+  status: active
+  developers:
+  - PoseBusters contributors
+  website: https://zenodo.org/records/8278563
+  repository:
+  - https://github.com/maabuu/posebusters
+  documentation: https://github.com/maabuu/posebusters
+  citation:
+  - https://doi.org/10.1039/D3SC04185A
+  chemisfree_status: curated-resource
+  notes: >-
+    The benchmark data are CC BY 4.0; this is distinct from the PoseBusters software package,
+    whose code is BSD-3-Clause. The benchmark includes source complexes with their own provenance
+    and rights, so retain original structure citations and check third-party conditions.
