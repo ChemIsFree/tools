@@ -14055,9 +14055,7 @@ tools:
   developers:
   - PoseBusters contributors
   website: https://zenodo.org/records/8278563
-  repository:
   - https://github.com/maabuu/posebusters
-  documentation: https://github.com/maabuu/posebusters
   citation:
   - https://doi.org/10.1039/D3SC04185A
   chemisfree_status: curated-resource
