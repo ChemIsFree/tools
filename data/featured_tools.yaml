@@ -293,6 +293,17 @@ domains:
       - chemlint
       - assayer-pubchempy
       - alphamissense-predictions
+  organization:
+    tools:
+      - catalist
+      - datawarrior
+      - open-enventory
+      - chemotion-eln
+      - elabftw
+      - openbis
+      - knime
+      - nextflow
+      - zenodo
   visualization:
     tools:
       - datawarrior
