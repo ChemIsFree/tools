@@ -276,6 +276,7 @@ domains:
       - retrobiocat
   data-analysis:
     tools:
+      - dubs
       - chembl
       - pubchem
       - assayer-bindingdb
