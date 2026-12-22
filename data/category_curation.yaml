@@ -2115,6 +2115,7 @@ category_curation:
         - 'LIT-PCBA'
         - 'MUV'
         - 'PoseBusters benchmark set'
+        - 'PoseBusters Benchmark'
       generative-and-reaction-datasets:
         - 'GuacaMol'
         - 'MOSES'
