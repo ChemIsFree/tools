@@ -44,9 +44,7 @@ Experimental and predicted protein structures, structure retrieval, and protein 
 | [Swiss-PdbViewer](https://spdbv.unil.ch/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [Uni-Fold](https://github.com/dptech-corp/Uni-Fold) | Protein Preparation; Protein Structure Prediction | Free / Open Source | — | — | registry-listed |
 | [Zebra3D](https://biokinet.belozersky.msu.ru/Zebra3D) | Generative Chemistry; Protein & Peptide Design; Data Curation | Free / Open Source | GUI / Web | — | registry-listed |
-
-## Supporting Resources
-
+\n## Supporting Resources\n
 | Resource | Type | Tasks | Access | Interface |
 |---|---|---|---|---|
 | [3D-Beacons](https://3d-beacons.org/) | database | — | Free Web | GUI / Web |

@@ -36,9 +36,7 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 | [SwissTargetPrediction](https://www.swisstargetprediction.ch) | Target Assessment & Validation | Free | GUI / Web | Web | registry-listed |
 | [TargetNet](https://targetnet.scbdd.com/) | Target Assessment & Validation | Free | GUI / Web | Web | Curated Resource |
 | [TransformerCPI](https://github.com/lifanchen-simm/transformerCPI) | Target Assessment & Validation; QSAR & Predictive Modelling | Free / Open Source | — | — | registry-listed |
-
-## Supporting Resources
-
+\n## Supporting Resources\n
 | Resource | Type | Tasks | Access | Interface |
 |---|---|---|---|---|
 | [DrugBank](https://go.drugbank.com/) | database | Target Assessment & Validation; Bioactivity Analysis; Clinical & Regulatory Evidence | Free | GUI / Web |

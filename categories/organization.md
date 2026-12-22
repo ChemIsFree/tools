@@ -50,9 +50,7 @@ Manage compounds, inventories, experiments, computing resources, and reproducibl
 | [VirtualFlow](https://virtual-flow.org/) | Structure-Based Virtual Screening; Molecular Docking; Pipeline Execution; Workflow Construction | Free / Open Source | CLI | Linux / Cloud | Curated Resource |
 | [Zenodo](https://zenodo.org/) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [Zotero](https://www.zotero.org/) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
-
-## Supporting Resources
-
+\n## Supporting Resources\n
 | Resource | Type | Tasks | Access | Interface |
 |---|---|---|---|---|
 | [Biopython](https://biopython.org/) | library | Data Curation | Free / Open Source | — |

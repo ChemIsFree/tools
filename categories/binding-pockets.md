@@ -52,9 +52,7 @@ Identify and characterize ligand-binding sites, cavities, and pockets on macromo
 | [SurfDock](https://github.com/CAODH/SurfDock) | Molecular Docking; Structure-Based Virtual Screening; Binding-Site Analysis | Free / Open Source | — | — | registry-listed |
 | [TargetDiff](https://github.com/guanjq/targetdiff) | Generative Chemistry; Binding-Site Analysis | Free / Open Source | — | — | registry-listed |
 | [VN-EGNN](https://github.com/ml-jku/vnegnn) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-
-## Supporting Resources
-
+\n## Supporting Resources\n
 | Resource | Type | Tasks | Access | Interface |
 |---|---|---|---|---|
 | [CASTp](http://sts.bioe.uic.edu/castp/) | web-tool | Binding-Site Analysis | Free | GUI / Web |

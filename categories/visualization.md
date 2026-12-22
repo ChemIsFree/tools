@@ -37,9 +37,7 @@ Molecular and protein visualisation, scientific graphics, and chemical structure
 | [Swiss-PdbViewer](https://spdbv.unil.ch/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [UCSF ChimeraX](https://www.cgl.ucsf.edu/chimerax/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [VMD — Visual Molecular Dynamics](https://www.ks.uiuc.edu/Research/vmd/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
-
-## Supporting Resources
-
+\n## Supporting Resources\n
 | Resource | Type | Tasks | Access | Interface |
 |---|---|---|---|---|
 | [3Dmol.js](https://3dmol.csb.pitt.edu/) | library | Molecular Visualization | Open Source | GUI / Web |
