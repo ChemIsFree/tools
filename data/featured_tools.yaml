@@ -96,6 +96,7 @@ domains:
       - assayer-uni-fold
       - assayer-zebra3d
       - assayer-ahoj-apo-holo-protein-search
+      - opendde
   binding-pockets:
     tools:
       - caviar
@@ -176,6 +177,7 @@ domains:
       - swisssimilarity
       - datawarrior
       - ranqsar
+      - psearch
   structure-based:
     tools:
       - alphafold-3-server
@@ -228,6 +230,7 @@ domains:
       - ringtail
       - oddt
       - assayer-dockingpie
+      - drydock
   structure-based-discovery:
     tools: []
   molecular-dynamics:
@@ -267,6 +270,7 @@ domains:
       - assayer-opera
       - biotransformer
       - assayer-open-systems-pharmacology-pk-sim-mobi
+      - admetshiny
   synthesis-reaction-design:
     tools:
       - aizynthfinder
@@ -275,6 +279,7 @@ domains:
       - rxn-sandbox
       - assayer-ibm-rxn-for-chemistry
       - retrobiocat
+      - renkin
   data-analysis:
     tools:
       - dubs
@@ -318,6 +323,16 @@ domains:
       - moldraw
       - reactio-draw
       - molcanvas
+      - penzene
+      - chemdraft
+      - chemweave
+      - reshiki
+      - kendraw
+      - elk-draw
+      - nmrcanvas-ashiflabs
+      - nmrium
+      - chemex
+      - multinmrfit
 
   laboratory-workflows:
     tools:

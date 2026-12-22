@@ -14085,3 +14085,463 @@ tools:
     The benchmark data are CC BY 4.0; this is distinct from the PoseBusters software package,
     whose code is BSD-3-Clause. The benchmark includes source complexes with their own provenance
     and rights, so retain original structure citations and check third-party conditions.
+- id: penzene
+  name: Penzene
+  description: Open-source native chemical structure editor with reaction schemes, mechanism arrows, editable vector exports, chemical descriptors, name-to-structure workflows, and Python/CLI automation.
+  catalogue: app
+  domain: [visualization]
+  tasks: [structure-drawing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: GPL-3.0-or-later
+  platforms: [linux, macos, windows, desktop]
+  interface: [gui, cli, python]
+  languages: [c++, python]
+  gpu: not-required
+  installation: [binary, pip, source]
+  status: active
+  developers: [Penzene contributors]
+  website: https://github.com/JamesOBrien2/penzene
+  repository: https://github.com/JamesOBrien2/penzene
+  documentation: https://penzene.readthedocs.io/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: >-
+    Opens ChemDraw CDX/CDXML, exports SVG/PNG/PDF, and exposes the same engine through
+    Python and CLI. Bundled NMRShiftDB2-derived reference data retain separate licence terms.
+- id: chemdraft
+  name: ChemDraft
+  description: Open-source desktop chemical drawing and reaction-scheme editor with CDX/CDXML import/export, plugins, and scripting/agent interfaces.
+  catalogue: app
+  domain: [visualization]
+  tasks: [structure-drawing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: Apache-2.0
+  platforms: [linux, macos, windows, desktop]
+  interface: [gui]
+  languages: [typescript]
+  gpu: not-required
+  installation: [binary, source]
+  status: active
+  developers: [JGassens]
+  website: https://chemdraft.ai/
+  repository: https://github.com/jgassens/ChemDraft
+  documentation: https://github.com/jgassens/ChemDraft
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Current README documents v1.2.6 and installers for macOS, Windows, and Linux; local-first documents and extensible plugins.
+- id: chemweave
+  name: Chemweave
+  description: Open-source chemical drawing and research-document workspace combining molecular and reaction drawing with editable documents, presentations, spreadsheets, and supporting-information layouts.
+  catalogue: app
+  domain: [visualization]
+  tasks: [structure-drawing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: GPL-3.0
+  platforms: [linux, macos, windows, web]
+  interface: [gui, web]
+  languages: [typescript]
+  gpu: not-required
+  installation: [binary, web, source]
+  status: active
+  developers: [Chemweave contributors]
+  website: https://nathanohare.github.io/Chemweave/
+  repository: https://github.com/nathanohare/Chemweave
+  documentation: https://github.com/nathanohare/Chemweave/wiki
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Beta/active development; supports CDXML, reaction-scheme layout, and editable structures in research documents. Save work frequently and consult its stable-update channel.
+- id: reshiki
+  name: ReShiki
+  description: Free cross-platform chemical drawing and reaction-scheme editor with publication-figure tools, chemical calculations, structure naming, and optional computational chemistry integrations.
+  catalogue: app
+  domain: [visualization]
+  tasks: [structure-drawing, nmr-spectroscopy-processing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: MIT OR Apache-2.0
+  platforms: [linux, macos, windows, web]
+  interface: [gui, web, cli, python]
+  languages: [rust, python]
+  gpu: optional
+  installation: [binary, pip, source]
+  status: active
+  developers: [ReShiki contributors]
+  website: https://reshiki.com/
+  repository: https://github.com/Ameyanagi/ReShiki
+  documentation: https://reshiki.com/guide/first-molecule/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Original code is dual-licensed MIT OR Apache-2.0. Bundled third-party components, optional xTB functionality, and NMRShiftDB2-derived reference data retain separate licence terms.
+- id: kendraw
+  name: Kendraw
+  description: Open-source browser-based chemical drawing editor with molecular property calculations, 1H/13C NMR shift prediction, structure import/export, and local self-hosting support.
+  catalogue: app
+  domain: [visualization]
+  tasks: [structure-drawing, nmr-spectroscopy-processing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: MIT
+  platforms: [web, linux, macos, windows]
+  interface: [web]
+  languages: [typescript, python]
+  gpu: not-required
+  installation: [web, source, container]
+  status: active
+  developers: [Kendraw contributors]
+  website: https://github.com/electrosenpai/kendraw
+  repository: https://github.com/electrosenpai/kendraw
+  documentation: https://github.com/electrosenpai/kendraw
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Includes an operational 1H/13C prediction module and chemical property panel; active development and feature coverage remains incomplete relative to mature commercial drawing software.
+- id: elk-draw
+  name: Elk_Draw
+  description: Windows chemical drawing application with structure editing, RDKit-based descriptors, and QSAR-related functionality.
+  catalogue: app
+  domain: [visualization]
+  tasks: [structure-drawing, molecular-descriptors-properties]
+  type: software
+  access: [free]
+  source_available: false
+  license: Proprietary; free for private, teaching, and non-commercial academic use; commercial use requires prior permission
+  platforms: [windows, desktop]
+  interface: [gui]
+  languages: [csharp]
+  gpu: not-required
+  installation: [binary]
+  status: active
+  developers: [Elk_Draw developer]
+  website: https://atlas.reshiki.com/tools/elk-draw-rdkit/
+  repository: []
+  documentation: https://atlas.reshiki.com/tools/elk-draw-rdkit/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: under-review, last_checked: 2026-12-22}
+  notes: >-
+    Included as a free, restricted-use tool at the user's request, not as open-source.
+    The listed profile reports non-commercial academic use only and Windows availability;
+    a first-party source repository could not be verified during this review.
+- id: nmrcanvas-ashiflabs
+  name: NMRcanvas (AshifLabs)
+  description: Browser-based NMR spectrum analysis tool with baseline and phase correction, peak detection, integration, and multiplet analysis.
+  catalogue: app
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: web-tool
+  access: [free]
+  source_available: false
+  license: Proprietary; hosted-service terms not confirmed
+  platforms: [web]
+  interface: [web]
+  gpu: not-required
+  installation: [web]
+  status: active
+  developers: [AshifLabs]
+  website: https://ashiflabs.com/ja/
+  repository: []
+  documentation: https://ashiflabs.com/ja/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: under-review, last_checked: 2026-12-22}
+  notes: >-
+    Listed as a free-to-start hosted service, not open-source. AshifLabs announced a
+    promotion making Pro free across its apps through 14 January 2027; ordinary pricing,
+    usage limits, and full service terms should be rechecked after that date.
+- id: nmrium
+  name: NMRium
+  description: Open-source NMR spectrum viewer and processing environment for interactive inspection, peak picking, assignments, and 1D/2D spectral workflows.
+  catalogue: app
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: MIT
+  platforms: [web]
+  interface: [web, api]
+  languages: [typescript]
+  gpu: not-required
+  installation: [web, source, npm]
+  status: active
+  developers: [Zakodium, NMRium contributors]
+  website: https://www.nmrium.org/
+  repository: https://github.com/cheminfo/nmrium
+  documentation: https://docs.nmrium.org/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: A web application and reusable React component for interactive NMR visualization and processing.
+- id: spinlab
+  name: SpinLab
+  description: Open-source Python toolkit for importing, processing, plotting, and analyzing NMR, EPR, and dynamic nuclear polarization spectroscopy data.
+  catalogue: resource
+  resource_type: library
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: library
+  access: [free, open-source]
+  source_available: true
+  license: MIT
+  platforms: [linux, macos, windows]
+  interface: [python]
+  languages: [python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [SpinLab contributors]
+  website: https://spinlaboratory.com/
+  repository: https://github.com/spinlaboratory/spinlab
+  documentation: https://spinlaboratory.com/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Supports common spectrometer formats, phase and baseline correction, integration, relaxation fitting, publication plotting, and processing audit logs.
+- id: chemex
+  name: ChemEx
+  description: Open-source NMR analysis software for characterizing chemical-exchange processes, including CPMG relaxation dispersion and CEST experiments.
+  catalogue: app
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: GPL-3.0
+  platforms: [linux, macos, windows]
+  interface: [cli, python]
+  languages: [python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [ENS NMR contributors]
+  website: https://ens-nmr.github.io/ChemEx/
+  repository: https://github.com/ens-nmr/ChemEx
+  documentation: https://ens-nmr.github.io/ChemEx/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Purpose-built quantitative fitting for chemical-exchange NMR experiments; current documentation requires Python 3.13 or later.
+- id: multinmrfit
+  name: MultiNMRFit
+  description: Open-source application for fitting series of 1D and pseudo-2D NMR spectra with shared and spectrum-specific parameters.
+  catalogue: app
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: GPL-3.0
+  platforms: [linux, macos, windows]
+  interface: [gui, python]
+  languages: [python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [NMRTeamTBI]
+  website: https://github.com/NMRTeamTBI/MultiNMRFit
+  repository: https://github.com/NMRTeamTBI/MultiNMRFit
+  documentation: https://github.com/NMRTeamTBI/MultiNMRFit
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Designed for fitting experimental NMR data series, including pseudo-2D spectra; consult repository releases for current platform-specific installation details.
+- id: nmrglue
+  name: nmrglue
+  description: Open-source Python package for reading, writing, converting, and processing NMR data from several common vendor and analysis-software formats.
+  catalogue: resource
+  resource_type: library
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: library
+  access: [free, open-source]
+  source_available: true
+  license: BSD-3-Clause
+  platforms: [linux, macos, windows]
+  interface: [python]
+  languages: [python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [nmrglue contributors]
+  website: https://nmrglue.readthedocs.io/
+  repository: https://github.com/jjhelmus/nmrglue
+  documentation: https://nmrglue.readthedocs.io/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Provides core NMR data import/export, spectral processing, peak picking, integration, fitting, and related Python utilities.
+- id: makeshift
+  name: Makeshift
+  description: Open-source Python toolkit for parsing BMRB NMR-STAR files and extracting protein NMR metadata, sequences, and chemical-shift data.
+  catalogue: resource
+  resource_type: library
+  domain: [visualization]
+  tasks: [nmr-spectroscopy-processing]
+  type: library
+  access: [free, open-source]
+  source_available: true
+  license: MIT
+  platforms: [linux, macos, windows]
+  interface: [python]
+  languages: [python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [WaymentSteele Lab]
+  website: https://github.com/WaymentSteeleLab/makeshift
+  repository: https://github.com/WaymentSteeleLab/makeshift
+  documentation: https://github.com/WaymentSteeleLab/makeshift
+  citation:
+  - https://doi.org/10.64898/2026.08.17.745346
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: Focused supporting library for protein NMR datasets; includes NMR-STAR parsing, sample/sequence extraction, chemical-shift access, and optional re-referencing helpers.
+- id: drydock
+  name: Drydock
+  description: Early-stage Linux workflow for reproducible high-throughput virtual screening, including receptor and ligand preparation, batch AutoDock Vina docking, and resumable result collection.
+  catalogue: app
+  domain: [structure-based]
+  tasks: [ligand-preparation, molecular-docking, structure-based-screening]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: GPL-3.0
+  platforms: [linux]
+  interface: [cli, gui]
+  languages: [python]
+  gpu: not-required
+  installation: [source, container]
+  status: active
+  developers: [Drydock contributors]
+  website: https://github.com/avinashkarkada/drydock
+  repository: https://github.com/avinashkarkada/drydock
+  documentation: https://github.com/avinashkarkada/drydock
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: under-review, last_checked: 2026-12-22}
+  notes: >-
+    Emphasizes bounded-memory library processing, detached/resumable jobs, locked
+    environments, and run manifests. New, low-adoption project: run its bundled
+    self-test and validate results locally before production screening.
+- id: psearch
+  name: PSearch
+  description: Open-source 3D ligand-based pharmacophore modelling and virtual-screening toolkit.
+  catalogue: app
+  domain: [ligand-based-qsar]
+  tasks: [pharmacophore-modelling, ligand-based-screening]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: BSD-3-Clause
+  platforms: [linux, macos, windows]
+  interface: [cli, python]
+  languages: [python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [PSearch contributors]
+  website: https://github.com/meddwl/psearch
+  repository: https://github.com/meddwl/psearch
+  documentation: https://github.com/meddwl/psearch
+  citation:
+  - https://doi.org/10.3390/molecules23123094
+  chemisfree_status: curated-resource
+  verification: {status: under-review, last_checked: 2026-12-22}
+  notes: >-
+    Generates 3D ligand-based pharmacophore models and screens compound libraries.
+    Its published method dates to 2018; verify dependency compatibility and benchmark
+    behaviour in the environment where it will be used.
+- id: admetshiny
+  name: ADMETShiny
+  description: Open-source R package and Shiny application for molecular descriptors, drug-likeness filtering, selected ADME predictions, and exploratory chemical-data visualization.
+  catalogue: app
+  domain: [admet-prediction]
+  tasks: [physicochemical-properties, drug-likeness, adme]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: MIT
+  platforms: [linux, macos, windows, web]
+  interface: [gui, web, r]
+  languages: [r]
+  gpu: not-required
+  installation: [source, cran]
+  status: active
+  developers: [ADMETShiny contributors]
+  website: https://xavierclementegarcia.github.io/ADMETShiny/
+  repository: https://github.com/xavierclementegarcia/ADMETShiny
+  documentation: https://github.com/xavierclementegarcia/ADMETShiny
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: >-
+    Combines CDK/Webchem descriptors, drug-likeness rules, BOILED-Egg and P-glycoprotein
+    predictions, and PCA/UMAP-style exploratory plots. Reviewed release 1.0.1 (Oct 2026).
+- id: opendde
+  name: OpenDDE
+  description: Open-source all-atom biomolecular foundation-model software for protein structure prediction, constraint-conditioned co-folding, and de novo binder design.
+  catalogue: app
+  domain: [protein-structures]
+  tasks: [protein-structure-prediction, protein-peptide-design]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: Apache-2.0 for inference code and v1 weights; OpenDDE-v2 Community License for v2 weights
+  platforms: [linux]
+  interface: [cli, python]
+  languages: [python]
+  gpu: recommended
+  installation: [source, container]
+  status: active
+  developers: [Aureka Research]
+  website: https://aurekaresearch.github.io/OpenDDE-Website/
+  repository: https://github.com/aurekaresearch/OpenDDE
+  documentation: https://github.com/aurekaresearch/OpenDDE
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: >-
+    Inference code and v1 checkpoints use Apache-2.0, but v2 model weights use a separate
+    community licence. That licence permits research, internal R&D and specified
+    drug-discovery commercialization, with attribution/other conditions; third-party
+    inference services require prior written agreement. Check model and weights licence
+    before deployment or redistribution.
+- id: renkin
+  name: RENKIN
+  description: Open-source local retrosynthesis planner and route-auditing toolkit with Rust, Python, CLI, MCP, and browser WebAssembly interfaces.
+  catalogue: app
+  domain: [retrosynthesis]
+  tasks: [retrosynthesis, route-planning, reaction-analysis]
+  type: software
+  access: [free, open-source]
+  source_available: true
+  license: MIT
+  platforms: [linux, macos, windows, web]
+  interface: [cli, python, web, api]
+  languages: [rust, python]
+  gpu: not-required
+  installation: [pip, source]
+  status: active
+  developers: [RENKIN contributors]
+  website: https://kent-tokyo.github.io/renkin/
+  repository: https://github.com/kent-tokyo/renkin
+  documentation: https://kent-tokyo.github.io/renkin/
+  citation: []
+  chemisfree_status: curated-resource
+  verification: {status: verified, last_checked: 2026-12-22}
+  notes: >-
+    Plans routes toward declared building-block stocks and audits routes from RENKIN,
+    AiZynthFinder, Syntheseus, and SynPlanner with structural, stock, forward-replay,
+    and provenance checks. Audit evidence does not establish laboratory feasibility.

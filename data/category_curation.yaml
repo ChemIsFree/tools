@@ -54,6 +54,7 @@ category_curation:
       - "Ringtail"
       - "Open Drug Discovery Toolkit (ODDT)"
       - "DockingPie"
+      - "Drydock"
     resources:
       - "ProBiS-Dock Database"
       - "ATLAS"
@@ -127,6 +128,7 @@ category_curation:
         - "PocketVina"
         - "FlexAID"
         - "MetalDock"
+        - "Drydock"
       fragment-based-generative-design:
         - "Fragmenstein"
         - "FragPELE"
@@ -268,6 +270,7 @@ category_curation:
       - "SwissSimilarity"
       - "DataWarrior"
       - "RANQSAR"
+      - "PSearch"
     resources:
       - "DataSAIL"
       - "QsarDB"
@@ -289,6 +292,7 @@ category_curation:
       ligand-similarity-virtual-screening:
         - "Pharmit"
         - "SwissSimilarity"
+        - "PSearch"
       sar-activity-exploration:
         - "DataWarrior"
 
@@ -307,6 +311,7 @@ category_curation:
       - "OPERA"
       - "BioTransformer"
       - "Open Systems Pharmacology (PK-Sim/MoBi)"
+      - "ADMETShiny"
     resources:
       - "Therapeutics Data Commons (TDC)"
       - "OpenADMET Models"
@@ -324,6 +329,7 @@ category_curation:
         - "Deep-PK"
         - "pkCSM"
         - "SwissADME"
+        - "ADMETShiny"
       toxicity-safety-prediction:
         - "ProTox 3.0"
         - "OPERA"
@@ -342,6 +348,7 @@ category_curation:
       - "RXN-Sandbox"
       - "RXN for Chemistry"
       - "RetroBioCat"
+      - "RENKIN"
     resources:
       - "AiZynthModels"
       - "Syntheseus"
@@ -360,6 +367,7 @@ category_curation:
         - "SynPlanner"
         - "RXN-Sandbox"
         - "RXN for Chemistry"
+        - "RENKIN"
       biocatalytic-pathway-planning:
         - "RetroBioCat"
 
@@ -493,6 +501,19 @@ category_curation:
       - "MCnebula"
       - "sights"
       - "Biased Signaling Atlas"
+      - "Penzene"
+      - "ChemDraft"
+      - "Chemweave"
+      - "ReShiki"
+      - "Kendraw"
+      - "Elk_Draw"
+      - "NMRcanvas (AshifLabs)"
+      - "NMRium"
+      - "SpinLab"
+      - "ChemEx"
+      - "MultiNMRFit"
+      - "nmrglue"
+      - "Makeshift"
 
   protein-structures:
     keep:
@@ -550,6 +571,7 @@ category_curation:
       - "Uni-Fold"
       - "Zebra3D"
       - "AHoJ: Apo Holo Protein Search"
+      - "OpenDDE"
 
   binding-pockets:
     keep:
@@ -1590,6 +1612,7 @@ category_curation:
       - "Uni-Fold"
       - "Zebra3D"
       - "AHoJ: Apo Holo Protein Search"
+      - "OpenDDE"
     visualization:
       - 'DataWarrior'
       - 'Chimera'
@@ -1639,6 +1662,19 @@ category_curation:
       - "MCnebula"
       - "sights"
       - "Biased Signaling Atlas"
+      - "Penzene"
+      - "ChemDraft"
+      - "Chemweave"
+      - "ReShiki"
+      - "Kendraw"
+      - "Elk_Draw"
+      - "NMRcanvas (AshifLabs)"
+      - "NMRium"
+      - "SpinLab"
+      - "ChemEx"
+      - "MultiNMRFit"
+      - "nmrglue"
+      - "Makeshift"
     binding-pockets:
       - 'P2Rank / PrankWeb'
       - 'P2Rank'

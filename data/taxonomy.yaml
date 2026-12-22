@@ -24,7 +24,7 @@ domains:
 
   visualization:
     name: Visualization and Drawing
-    description: Molecular and protein visualisation, scientific graphics, and chemical structure drawing and editing.
+    description: Molecular and protein visualisation, spectroscopy data processing, scientific graphics, and chemical structure drawing and editing.
     tasks:
       - id: molecular-visualization
         name: Molecular Visualization
@@ -34,6 +34,8 @@ domains:
         name: Trajectory Analysis
       - id: scientific-visualization
         name: Scientific Visualization
+      - id: nmr-spectroscopy-processing
+        name: NMR Spectroscopy Processing & Analysis
       - id: interaction-analysis
         name: Interaction Analysis
       - id: structure-drawing
