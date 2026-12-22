@@ -23,6 +23,7 @@ Structure-guided discovery, including preparation, docking, pose assessment, and
 | [DockingPie](https://github.com/paiardin/DockingPie) | Molecular Docking; Structure-Based Virtual Screening | Free / Open Source | GUI / Web | — | registry-listed |
 | [DockM8](https://github.com/DrugBud-Suite/DockM8) | Molecular Docking; Structure-Based Virtual Screening; Chemical Data Analysis | Free / Open Source | — | — | registry-listed |
 | [DockThor](https://dockthor.lncc.br/) | — | Free Web | GUI / Web | Web | Curated Resource |
+| [Drydock](https://github.com/avinashkarkada/drydock) | Ligand Preparation; Molecular Docking; Structure-Based Virtual Screening | Free / Open Source | GUI / Web + CLI | Linux | Curated Resource |
 | [DynamicBind](https://github.com/luwei0917/DynamicBind) | Molecular Docking; Structure-Based Virtual Screening; Generative Chemistry | Free / Open Source | — | — | registry-listed |
 | [FlexAID](https://github.com/NRGlab/FlexAID) | Molecular Docking; Structure-Based Virtual Screening | Free / Open Source | CLI | Linux | Curated Resource |
 | [FlowDock](https://github.com/BioinfoMachineLearning/FlowDock) | Molecular Docking; Structure-Based Virtual Screening; Generative Chemistry | Free / Open Source | — | — | registry-listed |

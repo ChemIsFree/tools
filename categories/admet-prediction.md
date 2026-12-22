@@ -12,6 +12,7 @@ Predict physicochemical, absorption, distribution, metabolism, excretion, and to
 | [Admetica](https://github.com/datagrok-ai/admetica) | ADME Prediction; Toxicity Prediction; Physicochemical Properties | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
 | [ADMETlab 3.0](https://admetlab3.scbdd.com/) | ADME Prediction; Toxicity Prediction; Drug-Likeness; Physicochemical Properties | Free | GUI / Web | Web | Curated Resource |
 | [admetSAR 3.0](http://lmmd.ecust.edu.cn/admetsar3/) | — | Free Web | GUI / Web | Web | Curated Resource |
+| [ADMETShiny](https://xavierclementegarcia.github.io/ADMETShiny/) | Physicochemical Properties; Drug-Likeness; ADME Prediction | Free / Open Source | GUI / Web | Linux / Macos / Windows / Web | Curated Resource |
 | [BioTransformer](https://biotransformer.ca/) | — | Free | CLI | Linux / Macos / Windows | Curated Resource |
 | [Deep-PK](https://biosig.lab.uq.edu.au/deeppk/prediction) | ADME Prediction; Toxicity Prediction; Drug-Likeness; Physicochemical Properties | Free | GUI / Web | Web | Curated Resource |
 | [Open Systems Pharmacology (PK-Sim/MoBi)](https://github.com/Open-Systems-Pharmacology/Suite) | ADME Prediction | Free / Open Source | — | — | registry-listed |

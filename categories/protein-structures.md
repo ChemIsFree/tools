@@ -29,6 +29,7 @@ Experimental and predicted protein structures, structure retrieval, and protein 
 | [iAREA-AFFINITY](https://affinity.cuhk.edu.cn/) | Protein & Peptide Design; QSAR & Predictive Modelling | Free | GUI / Web | Web | registry-listed |
 | [lacuna](https://github.com/mooreneural/lacuna) | Protein Preparation; Protein Structure Prediction; Binding-Site Analysis; Molecular Docking | Free / Open Source | — | — | registry-listed |
 | [Meeko](https://meeko.readthedocs.io/) | Ligand Preparation; Protein Preparation; Structure Conversion | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
+| [OpenDDE](https://aurekaresearch.github.io/OpenDDE-Website/) | Protein Structure Prediction; Protein & Peptide Design | Free / Open Source | CLI | Linux | Curated Resource |
 | [OpenFold3](https://openfold.io/) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
 | [PEP-SiteFinder](https://mobyle.rpbs.univ-paris-diderot.fr/cgi-bin/portal.py#forms::PEP-SiteFinder) | Binding-Site Analysis; Protein Structure Prediction; Quantum Chemistry | Free | GUI / Web | Web | registry-listed |
 | [peptidy](https://github.com/molML/peptidy) | Protein & Peptide Design; QSAR & Predictive Modelling; Generative Chemistry | Free / Open Source | — | — | registry-listed |
