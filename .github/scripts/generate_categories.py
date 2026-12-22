@@ -180,7 +180,7 @@ def main():
             for item in curated_pool:
                 for override in (curation_data.get("category_curation", {}) or {}).get("record_overrides", []):
                     if name_matches(item, override.get("names") or []):
-                        for field in ("name", "description", "catalogue", "resource_type", "type", "access",
+                        for field in ("name", "description", "catalogue", "resource_type", "type", "tasks", "access",
                                       "source_available", "license", "platforms", "interface", "languages",
                                       "gpu", "installation", "status", "developers", "website", "repository",
                                       "documentation", "citation", "notes", "verification", "chemisfree_status",
@@ -301,22 +301,26 @@ def main():
 
         if applications:
 
-            output.append(
-                "| Application | Tasks | Access | Interface | Platforms | Status |"
-            )
-
-            output.append(
-                "|---|---|---|---|---|---|"
-            )
+            if domain_id == "organization":
+                output.append("| Application | Workflow area | Tasks | Access | Interface | Platforms | Status |")
+                output.append("|---|---|---|---|---|---|---|")
+            else:
+                output.append("| Application | Tasks | Access | Interface | Platforms | Status |")
+                output.append("|---|---|---|---|---|---|")
 
 
             for tool in sorted(
                 applications,
-                key=lambda item:
-                    item.get(
-                        "name",
-                        ""
-                    ).lower()
+                key=lambda item: (
+                    next(
+                        (index for index, alias in enumerate(
+                            ((curation_data.get("category_curation", {}) or {}).get(domain_id, {}) or {}).get("keep") or []
+                        ) if name_matches(item, [alias])),
+                        10**6,
+                    )
+                    if domain_id == "organization"
+                    else item.get("name", "").lower()
+                )
             ):
 
                 name = tool.get(
@@ -372,15 +376,33 @@ def main():
                     )
 
 
-                output.append(
-                    "| "
-                    f"{name} | "
-                    f"{'; '.join(task_names) or '—'} | "
-                    f"{format_list(tool.get('access', []))} | "
-                    f"{' + '.join(interface) or '—'} | "
-                    f"{format_list(tool.get('platforms', []))} | "
-                    f"{format_status(tool.get('chemisfree_status'))} |"
-                )
+                if domain_id == "organization":
+                    organization_groups = (curation_data.get("category_curation", {}) or {}).get("organization", {}).get("subcategories", {}) or {}
+                    organization_area = next(
+                        (group_id.replace("-", " ").title() for group_id, aliases in organization_groups.items()
+                         if name_matches(tool, aliases or [])),
+                        "—",
+                    )
+                    output.append(
+                        "| "
+                        f"{name} | "
+                        f"{organization_area} | "
+                        f"{'; '.join(task_names) or '—'} | "
+                        f"{format_list(tool.get('access', []))} | "
+                        f"{' + '.join(interface) or '—'} | "
+                        f"{format_list(tool.get('platforms', []))} | "
+                        f"{format_status(tool.get('chemisfree_status'))} |"
+                    )
+                else:
+                    output.append(
+                        "| "
+                        f"{name} | "
+                        f"{'; '.join(task_names) or '—'} | "
+                        f"{format_list(tool.get('access', []))} | "
+                        f"{' + '.join(interface) or '—'} | "
+                        f"{format_list(tool.get('platforms', []))} | "
+                        f"{format_status(tool.get('chemisfree_status'))} |"
+                    )
 
 
         else:
@@ -395,7 +417,42 @@ def main():
         # -------------------------------------------------
 
         if resources:
-            if domain_id == "libraries-datasets":
+            if domain_id == "organization":
+                organization_rule = (curation_data.get("category_curation", {}) or {}).get("organization", {}) or {}
+                organization_groups = organization_rule.get("subcategories") or {}
+                output.append("\\n## Supporting Resources\\n")
+                output.append("| Resource | Workflow area | Type | Primary use | Access | Licence |")
+                output.append("|---|---|---|---|---|---|")
+                resource_order = organization_rule.get("resources") or []
+                for tool in sorted(
+                    resources,
+                    key=lambda item: next(
+                        (index for index, alias in enumerate(resource_order) if name_matches(item, [alias])),
+                        len(resource_order),
+                    ),
+                ):
+                    name = tool.get("name", "Unnamed")
+                    website = tool.get("website", "")
+                    if website:
+                        name = f"[{name}]({website})"
+                    organization_area = next(
+                        (group_id.replace("-", " ").title() for group_id, aliases in organization_groups.items()
+                         if name_matches(tool, aliases or [])),
+                        "—",
+                    )
+                    description = " ".join(str(tool.get("description") or "—").split()).replace("|", "&#124;")
+                    licence = str(tool.get("license") or "Not specified").replace("|", "&#124;")
+                    resource_type = tool.get("resource_type") or tool.get("type", "resource")
+                    output.append(
+                        "| "
+                        f"{name} | "
+                        f"{organization_area} | "
+                        f"{resource_type} | "
+                        f"{description} | "
+                        f"{format_list(tool.get('access', []))} | "
+                        f"{licence} |"
+                    )
+            elif domain_id == "libraries-datasets":
                 libraries_rule = (curation_data.get("category_curation", {}) or {}).get(domain_id, {}) or {}
                 resource_order = libraries_rule.get("resources") or []
                 groups = libraries_rule.get("subcategories") or {}
