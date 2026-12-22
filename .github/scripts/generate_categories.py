@@ -395,102 +395,108 @@ def main():
         # -------------------------------------------------
 
         if resources:
+            if domain_id == "libraries-datasets":
+                libraries_rule = (curation_data.get("category_curation", {}) or {}).get(domain_id, {}) or {}
+                resource_order = libraries_rule.get("resources") or []
+                groups = libraries_rule.get("subcategories") or {}
+                group_layout = {
+                    "core-cheminformatics-libraries": ("Libraries", "A. Core cheminformatics libraries"),
+                    "drug-discovery-ml-libraries": ("Libraries", "B. Drug-discovery ML libraries"),
+                    "molecular-modelling-libraries": ("Libraries", "C. Molecular modelling and bioinformatics libraries"),
+                    "compound-and-natural-product-collections": ("Databases and compound collections", "D. Chemical compound, screening, and natural-product collections"),
+                    "bioactivity-target-databases": ("Bioactivity and target data", "E. Bioactivity and target databases"),
+                    "protein-structure-archives": ("Structural and predictive datasets", "F. Protein structures and biological reference archives"),
+                    "admet-qsar-benchmarks": ("Structural and predictive datasets", "G. ADMET, QSAR, and molecular-property datasets"),
+                    "structure-based-benchmarks": ("Structural and predictive datasets", "H. Structure-based screening and docking benchmarks"),
+                    "generative-and-reaction-datasets": ("Structural and predictive datasets", "I. Generative chemistry and reaction datasets"),
+                }
+                current_parent = None
 
-            output.append(
-                "\n## Supporting Resources\n"
-            )
+                for subcategory_id, aliases in groups.items():
+                    group_resources = [
+                        tool for tool in resources
+                        if name_matches(tool, aliases or [])
+                    ]
+                    if not group_resources:
+                        continue
 
-            output.append(
-                "| Resource | Type | Tasks | Access | Interface |"
-            )
-
-            output.append(
-                "|---|---|---|---|---|"
-            )
-
-
-            for tool in sorted(
-                resources,
-                key=lambda item:
-                    item.get(
-                        "name",
-                        ""
-                    ).lower()
-            ):
-
-                name = tool.get(
-                    "name",
-                    "Unnamed"
-                )
-
-                website = tool.get(
-                    "website",
-                    ""
-                )
-
-                if website:
-
-                    name = (
-                        f"[{name}]"
-                        f"({website})"
+                    parent, heading = group_layout.get(
+                        subcategory_id,
+                        ("Supporting datasets and libraries", subcategory_id.replace("-", " ").title()),
                     )
+                    if parent != current_parent:
+                        output.append(f"\\n## {parent}\\n")
+                        current_parent = parent
+                    output.append(f"\\n### {heading}\\n")
+                    output.append("| Resource | Type | Primary use | Access | Licence |")
+                    output.append("|---|---|---|---|---|")
 
+                    def resource_priority(item):
+                        return next(
+                            (index for index, alias in enumerate(resource_order)
+                             if name_matches(item, [alias])),
+                            len(resource_order),
+                        )
 
-                task_names = [
-                    get_task_name(
-                        taxonomy,
-                        task_id
-                    )
-                    for task_id in tool.get(
-                        "tasks",
-                        []
-                    )
-                ]
-
-
-                interface = []
-
-                interfaces = tool.get(
-                    "interface",
-                    []
-                )
-
-                if (
-                    "gui" in interfaces
-                    or "web" in interfaces
-                ):
-
-                    interface.append(
-                        "GUI / Web"
-                    )
-
-                if "cli" in interfaces:
-
-                    interface.append(
-                        "CLI"
-                    )
-
-
-                resource_type = (
-                    tool.get(
-                        "resource_type"
-                    )
-                    or tool.get(
-                        "type",
-                        "resource"
-                    )
-                )
-
+                    for tool in sorted(group_resources, key=resource_priority):
+                        name = tool.get("name", "Unnamed")
+                        website = tool.get("website", "")
+                        if website:
+                            name = f"[{name}]({website})"
+                        resource_type = tool.get("resource_type") or tool.get("type", "resource")
+                        description = " ".join(str(tool.get("description") or "—").split())
+                        description = description.replace("|", "&#124;")
+                        licence = str(tool.get("license") or "Not specified").replace("|", "&#124;")
+                        output.append(
+                            "| "
+                            f"{name} | "
+                            f"{resource_type} | "
+                            f"{description} | "
+                            f"{format_list(tool.get('access', []))} | "
+                            f"{licence} |"
+                        )
 
                 output.append(
-                    "| "
-                    f"{name} | "
-                    f"{resource_type} | "
-                    f"{'; '.join(task_names) or '—'} | "
-                    f"{format_list(tool.get('access', []))} | "
-                    f"{' + '.join(interface) or '—'} |"
+                    "\\n**Data use:** Availability does not imply unrestricted reuse. Check the original "
+                    "source licence, redistribution terms, provenance, assay units and conditions, "
+                    "dataset version, and train/test leakage before modelling or publication. "
+                    "Predicted structures, experimental archives, vendor catalogues and curated "
+                    "benchmark sets are not interchangeable.\\n"
                 )
+            else:
+                output.append("\\n## Supporting Resources\\n")
+                output.append("| Resource | Type | Tasks | Access | Interface |")
+                output.append("|---|---|---|---|---|")
 
+                for tool in sorted(
+                    resources,
+                    key=lambda item: item.get("name", "").lower()
+                ):
+                    name = tool.get("name", "Unnamed")
+                    website = tool.get("website", "")
+                    if website:
+                        name = f"[{name}]({website})"
+
+                    task_names = [
+                        get_task_name(taxonomy, task_id)
+                        for task_id in tool.get("tasks", [])
+                    ]
+                    interface = []
+                    interfaces = tool.get("interface", [])
+                    if "gui" in interfaces or "web" in interfaces:
+                        interface.append("GUI / Web")
+                    if "cli" in interfaces:
+                        interface.append("CLI")
+
+                    resource_type = tool.get("resource_type") or tool.get("type", "resource")
+                    output.append(
+                        "| "
+                        f"{name} | "
+                        f"{resource_type} | "
+                        f"{'; '.join(task_names) or '—'} | "
+                        f"{format_list(tool.get('access', []))} | "
+                        f"{' + '.join(interface) or '—'} |"
+                    )
 
         output.append(
             "\n---\n"
