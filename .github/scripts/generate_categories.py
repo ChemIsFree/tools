@@ -420,7 +420,7 @@ def main():
             if domain_id == "organization":
                 organization_rule = (curation_data.get("category_curation", {}) or {}).get("organization", {}) or {}
                 organization_groups = organization_rule.get("subcategories") or {}
-                output.append("\\n## Supporting Resources\\n")
+                output.append("\n## Supporting Resources\n")
                 output.append("| Resource | Workflow area | Type | Primary use | Access | Licence |")
                 output.append("|---|---|---|---|---|---|")
                 resource_order = organization_rule.get("resources") or []
