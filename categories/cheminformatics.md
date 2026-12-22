@@ -8,7 +8,7 @@ Chemical structure handling, descriptors, fingerprints, chemical space, and comp
 
 | Application | Tasks | Access | Interface | Platforms | Status |
 |---|---|---|---|---|---|
-| [CataList](https://github.com/DionysisKampasis/CataList) | Inventory Management; Structure Elucidation; Chemical Structure Drawing & Editing; Molecular Descriptors & Properties; Structure Search | Free | GUI / Web | Desktop | **ChemIsFree Project** |
+| [CataList](https://github.com/DionysisKampasis/CataList) | Inventory Management; Structure Elucidation; Chemical Structure Drawing & Editing; Name To Structure; Identifier Resolution; Chemical File Conversion; Molecular Descriptors & Properties; Structure Search | Free | GUI / Web | Desktop | **ChemIsFree Project** |
 | [ChEMBL Beaker](https://www.ebi.ac.uk/chembl/api/utils/docs) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [DataWarrior](https://openmolecules.org/datawarrior/) | Bioactivity Analysis; Data Curation; Chemical Data Analysis; Molecular Descriptors & Properties; Scaffold Analysis; QSAR & Predictive Modelling; Structure Conversion; Molecular Visualization | Free / Open Source | GUI / Web | Linux / Macos / Windows / Desktop | Curated Resource |
 | [Dimorphite-DL](https://github.com/durrantlab/dimorphite_dl) | — | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
