@@ -155,7 +155,42 @@ def main():
 
     for domain_id, domain in domains.items():
 
-        if domain_id in curated_keep:
+        if domain_id == "libraries-datasets":
+            # Libraries & Datasets has a resource whitelist plus a very small set of
+            # relevant applications. Keep it separate from the broader legacy tags.
+            libraries_rule = (curation_data.get("category_curation", {}) or {}).get(domain_id, {}) or {}
+            selected_keep = list(libraries_rule.get("resources") or []) + list(libraries_rule.get("tools") or [])
+            primary_names = {normalized_name(tool.get("name")) for tool in tools}
+            primary_urls = {
+                str(tool.get("website") or "").strip().lower().rstrip("/")
+                for tool in tools if tool.get("website")
+            }
+            curated_imports = []
+            for source_item in imported_tools:
+                item = dict(source_item)
+                if not name_matches(item, selected_keep):
+                    continue
+                item_name = normalized_name(item.get("name"))
+                item_url = str(item.get("website") or "").strip().lower().rstrip("/")
+                if item_name in primary_names or (item_url and item_url in primary_urls):
+                    continue
+                curated_imports.append(item)
+
+            curated_pool = [dict(tool) for tool in tools] + curated_imports
+            for item in curated_pool:
+                for override in (curation_data.get("category_curation", {}) or {}).get("record_overrides", []):
+                    if name_matches(item, override.get("names") or []):
+                        for field in ("name", "description", "catalogue", "resource_type", "type", "access",
+                                      "source_available", "license", "platforms", "interface", "languages",
+                                      "gpu", "installation", "status", "developers", "website", "repository",
+                                      "documentation", "citation", "notes", "verification", "chemisfree_status",
+                                      "interface_classification"):
+                            if field in override and override[field] is not None:
+                                item[field] = override[field]
+                        if override.get("clear_resource_type"):
+                            item.pop("resource_type", None)
+            domain_tools = [tool for tool in curated_pool if name_matches(tool, selected_keep)]
+        elif domain_id in curated_keep:
             # Editorial categories use an explicit shortlist, including imported Assayer
             # records when they provide the best existing metadata. Reuse records rather
             # than creating duplicate rows for the same name or official URL.
