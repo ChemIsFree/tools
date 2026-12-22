@@ -9,8 +9,12 @@ Compound collections, screening libraries, curated reference databases, and scie
 | Application | Tasks | Access | Interface | Platforms | Status |
 |---|---|---|---|---|---|
 | [DUBS](https://github.com/chopralab/lemon/tree/master/dubs) | Structure-Based Virtual Screening; Benchmarks & Datasets | Free / Open Source | CLI | Linux | Curated Resource |
-\n## Libraries\n
-\n### A. Core cheminformatics libraries\n
+
+## Libraries
+
+
+### A. Core cheminformatics libraries
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [RDKit](https://www.rdkit.org/) | library | Open-source cheminformatics and machine-learning software for working with molecular structures, descriptors, fingerprints, molecular databases, and related chemical data. | Free / Open Source | BSD-3-Clause |
@@ -19,13 +23,17 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [molfeat](https://github.com/datamol-io/molfeat) | library | Python package for generating molecular features and fingerprints for machine learning. | Open Source | Apache-2.0 |
 | [CDPKit](https://github.com/molinfo-vienna/CDPKit) | library | Open-source cheminformatics and molecular modeling toolkit with APIs and command-line utilities. | Free | Not verified |
 | [scikit-mol](https://github.com/EBjerrum/scikit-mol) | library | Scikit-learn-compatible molecular featurization and cheminformatics tools. | Free | Not verified |
-\n### B. Drug-discovery ML libraries\n
+
+### B. Drug-discovery ML libraries
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [DeepChem](https://deepchem.io/) | library | Open-source Python toolkit for applying deep learning and machine learning to drug discovery, quantum chemistry, materials science, and biology. | Free / Open Source | MIT |
 | [Therapeutics Data Commons (TDC)](https://tdcommons.ai/) | library | Open AI-ready benchmark datasets, evaluation tasks and model utilities spanning drug discovery, ADMET and related therapeutic prediction problems. | Free / Open Source | MIT |
 | [OpenADMET Models](https://openadmet.org/) | library | Open machine-learning workflows and model architectures for building, training and evaluating ADMET predictors, with accompanying examples and benchmark assets. | Free / Open Source | MIT for OpenADMET Models code; data and model assets may use separate licences (often CC BY 4.0) |
-\n### C. Molecular modelling and bioinformatics libraries\n
+
+### C. Molecular modelling and bioinformatics libraries
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [Biopython](https://biopython.org/) | library | Python tools and libraries for computational molecular biology and bioinformatics, including sequence analysis, structure handling, databases, and biological data processing. | Free / Open Source | Biopython License Agreement |
@@ -33,8 +41,12 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [Open Force Field (Sage)](https://openforcefield.org/) | library | Open force-field parameter set and ecosystem for small-molecule molecular mechanics. | Open Source | MIT |
 | [PyMBAR](https://github.com/choderalab/pymbar) | library | Python toolkit for multistate Bennett acceptance ratio analysis and free-energy estimation. | Open Source | MIT |
 | [deeptime](https://deeptime-ml.github.io/) | library | Python library for statistical analysis and machine learning of molecular dynamics and dynamical systems. | Open Source | BSD-3-Clause |
-\n## Databases and compound collections\n
-\n### D. Chemical compound, screening, and natural-product collections\n
+
+## Databases and compound collections
+
+
+### D. Chemical compound, screening, and natural-product collections
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [PubChem](https://pubchem.ncbi.nlm.nih.gov/) | database | Open chemistry database providing chemical structures, identifiers, properties, biological activities, safety data, patents, and related chemical information. | Free | public |
@@ -50,8 +62,12 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [Drug Repurposing Hub](https://repo-hub.broadinstitute.org/repurposing) | database | Curated annotation resource for approved drugs, clinical-trial compounds and preclinical tool compounds with mechanisms, targets and indications. | Free Web | Metadata CC BY 4.0 for research use; commercial redistribution restrictions apply, and physical compound library access requires an MTA |
 | [Human Metabolome Database (HMDB)](https://hmdb.ca/) | database | Curated database of human metabolites, chemical structures, concentration data and associated biological and clinical information. | Free Web | CC BY-NC 4.0; commercial reuse and redistribution require explicit permission. |
 | [FoodDB](https://foodb.ca/) | database | Food database linking food constituents, chemical structures, and associated data. | Free | Not verified |
-\n## Bioactivity and target data\n
-\n### E. Bioactivity and target databases\n
+
+## Bioactivity and target data
+
+
+### E. Bioactivity and target databases
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [ChEMBL](https://www.ebi.ac.uk/chembl/) | database | Open-access database of manually curated bioactivity data covering small molecules and their biological activities. | Free | CC BY-SA 3.0 |
@@ -62,8 +78,12 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [Pharos](https://pharos.nih.gov/) | database | Target-centric portal that organizes protein targets by knowledge level and links target biology, disease associations, ligands and drug information. | Free | Not specified |
 | [DrugBank](https://go.drugbank.com/) | database | Drug knowledgebase connecting drug structures, pharmacological properties, mechanisms of action, drug targets, interactions, and clinical information. | Free | Access and reuse terms vary by use; consult DrugBank licensing terms. |
 | [Papyrus](https://data.4tu.nl/articles/dataset/Papyrus_-_A_large_scale_curated_dataset_aimed_at_bioactivity_predictions/16896406) | dataset | Large, curated and standardised small-molecule bioactivity dataset aggregated from multiple public sources for QSAR and proteochemometric modelling. | Free | CC BY-SA 4.0 |
-\n## Structural and predictive datasets\n
-\n### F. Protein structures and biological reference archives\n
+
+## Structural and predictive datasets
+
+
+### F. Protein structures and biological reference archives
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [RCSB Protein Data Bank (PDB)](https://www.rcsb.org/) | database | Public structural biology archive and web tools for searching, viewing, comparing and downloading experimentally determined macromolecular structures and computed structure models. | Free | Public data; see RCSB/wwPDB terms |
@@ -74,7 +94,9 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [ModBase](https://modbase.compbio.ucsf.edu/) | database | Database of annotated comparative protein structure models, with alignment and modelling information for model interpretation. | Free Web | Database terms and the underlying template/model source terms apply; verify before redistribution |
 | [AlphaFill](https://alphafill.eu/) | database | Resource that transfers ligands, cofactors, and ions into predicted protein structures using homologous experimental structures. | Free | Not verified |
 | [UniProt](https://www.uniprot.org/) | database | Protein sequence, gene, and functional annotation database with curated evidence and cross-references for target assessment. | Free | CC BY 4.0 |
-\n### G. ADMET, QSAR, and molecular-property datasets\n
+
+### G. ADMET, QSAR, and molecular-property datasets
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [MoleculeNet](https://moleculenet.org/) | dataset | Benchmark collection for machine-learning tasks in molecular and materials sciences. | Free | Not verified |
@@ -87,7 +109,9 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [B3DB](https://github.com/theochem/B3DB) | dataset | Curated blood-brain barrier dataset containing molecular structures and experimentally derived BBB permeability labels for machine-learning research. | Free / Open Source | CC0-1.0 |
 | [QsarDB](https://qsardb.org/) | database | FAIR repository for QSAR/QSPR data, prediction models and QMRF model documentation, with services for model inspection and prediction. | Free Web | Model-specific; check the terms for each archived model and dataset. |
 | [Polaris](https://polarishub.io/) | dataset | Platform and benchmark ecosystem for evaluating molecular-property and drug-discovery models with versioned datasets, tasks and reproducible evaluation workflows. | Free Web | Platform terms apply; each benchmark dataset has its own licence and data-use conditions |
-\n### H. Structure-based screening and docking benchmarks\n
+
+### H. Structure-based screening and docking benchmarks
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [PDBbind](http://www.pdbbind.org.cn/) | dataset | Collection of protein–ligand complexes associated with experimentally measured binding affinities for docking and affinity-modelling benchmarks. | Free | Release-specific access and redistribution terms apply; check the current dataset agreement |
@@ -101,14 +125,18 @@ Compound collections, screening libraries, curated reference databases, and scie
 | [LIT-PCBA](https://lab.drugdesign.unistra.fr/datasets/lit-pcba/) | dataset | Literature-derived, large-scale protein-target screening benchmark with experimentally confirmed active and inactive compounds for evaluating virtual-screening methods. | Free | Not specified |
 | [PoseBusters Benchmark](https://zenodo.org/records/8278563) | dataset | Reference set of experimentally determined protein-ligand complexes used to assess the physical validity and generalisation of predicted docking poses. | Free | CC BY 4.0 |
 | [MUV — Maximum Unbiased Validation](https://pubchem.ncbi.nlm.nih.gov/) | dataset | Benchmark dataset designed to evaluate virtual-screening methods using assay-derived actives and carefully constructed decoy sets. | Free Web | Source assay and benchmark terms apply; document the exact MUV release |
-\n### I. Generative chemistry and reaction datasets\n
+
+### I. Generative chemistry and reaction datasets
+
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
 | [GuacaMol](https://github.com/BenevolentAI/guacamol) | dataset | Benchmark suite for evaluating goal-directed molecular generation and distribution-learning models. | Free / Open Source | MIT |
 | [MOSES](https://github.com/molecularsets/moses) | dataset | Benchmark suite and datasets for evaluating molecular generation models. | Free / Open Source | MIT |
 | [Open Reaction Database](https://open-reaction-database.org/) | dataset | Open schema and repository for sharing machine-readable organic reaction data. | Free Web | CC-BY-SA-4.0 for the data; Apache-2.0 for associated code |
 | [USPTO Patent Reaction Dataset](https://www.uspto.gov/ip-policy/economic-research/research-datasets) | dataset | Patent-derived reaction data used to develop and evaluate reaction-prediction and retrosynthesis models. | Free Web | Public patent records are accessible, but extracted reaction datasets and individual releases may have separate terms; verify the specific source. |
-\n**Data use:** Availability does not imply unrestricted reuse. Check the original source licence, redistribution terms, provenance, assay units and conditions, dataset version, and train/test leakage before modelling or publication. Predicted structures, experimental archives, vendor catalogues and curated benchmark sets are not interchangeable.\n
+
+**Data use:** Availability does not imply unrestricted reuse. Check the original source licence, redistribution terms, provenance, assay units and conditions, dataset version, and train/test leakage before modelling or publication. Predicted structures, experimental archives, vendor catalogues and curated benchmark sets are not interchangeable.
+
 
 ---
 
