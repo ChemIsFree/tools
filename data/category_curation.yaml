@@ -363,6 +363,37 @@ category_curation:
       biocatalytic-pathway-planning:
         - "RetroBioCat"
 
+  # Nomenclature and Format Conversion is a focused set of reliable name/structure and file/identifier conversion tools.
+  nomenclature-format-conversion:
+    keep:
+      - "CataList"
+      - "OPSIN"
+      - "NCI/CADD Chemical Identifier Resolver"
+      - "Orthonym"
+      - "OpenClatura"
+      - "iupac-name"
+      - "Open Babel"
+      - "PubChem Identifier Exchange Service"
+    resources:
+      - "RDKit"
+      - "Chemistry Development Kit"
+      - "InChI Software"
+      - "PubChem"
+    subcategories:
+      integrated-identity-and-file-workflows:
+        - "CataList"
+      name-to-structure-resolution:
+        - "OPSIN"
+        - "NCI/CADD Chemical Identifier Resolver"
+      structure-to-iupac-name-generation:
+        - "Orthonym"
+        - "OpenClatura"
+      bidirectional-browser-nomenclature:
+        - "iupac-name"
+      molecular-file-and-batch-identifier-conversion:
+        - "Open Babel"
+        - "PubChem Identifier Exchange Service"
+
   # Suppress the imported ZINC22 duplicate; the maintained ZINC entry is updated to the current ZINC22 portal.
   exclude_registry:
     - "ZINC22"
@@ -1115,7 +1146,7 @@ category_curation:
       website: https://www.ebi.ac.uk/opsin/
       repository: https://github.com/dan2097/opsin
       documentation: https://www.ebi.ac.uk/opsin/
-      notes: "Open-source IUPAC name-to-structure parser with web, API and Java/CLI options; outputs include SMILES, CML and InChI. It is not a general resolver for trivial names, and returned structures should be checked for nomenclature coverage and stereochemistry."
+      notes: "OPSIN 2.10.0 is an open-source systematic nomenclature parser with web, API and Java/CLI options; outputs include SMILES, CML and InChI. It parses supported systematic names rather than acting as a synonym/database resolver; check nomenclature coverage and stereochemistry."
 
     - names: [DrugEx]
       catalogue: app
