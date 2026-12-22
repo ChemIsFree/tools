@@ -99,6 +99,7 @@ domains:
   binding-pockets:
     tools:
       - caviar
+      - assayer-cavityspace
       - fpocket
       - assayer-fpocketweb
       - assayer-ahoj-apo-holo-protein-search
