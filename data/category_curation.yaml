@@ -1990,6 +1990,7 @@ category_curation:
       - 'KNIME Analytics Platform'
       - 'Nextflow'
       - 'Zenodo'
+      - 'Chemotion Repository'
     resources:
       - 'Chemotion Repository'
     subcategories:
