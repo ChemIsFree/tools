@@ -1964,7 +1964,6 @@ category_curation:
       - 'Datamol'
       - 'molfeat'
       - 'Biopython'
-      - 'OpenMM'
       - 'MDAnalysis'
       - 'Open Force Field (Sage)'
       - 'OpenADMET Models'
@@ -2050,7 +2049,6 @@ category_curation:
         - 'Therapeutics Data Commons (TDC)'
         - 'OpenADMET Models'
       molecular-modelling-libraries:
-        - 'OpenMM'
         - 'MDAnalysis'
         - 'Open Force Field (Sage)'
         - 'PyMBAR'
