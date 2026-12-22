@@ -1442,6 +1442,60 @@ category_curation:
 
 
 
+    - names: [Chemotion ELN]
+      interface: [web]
+      platforms: [linux]
+      tasks: [inventory-management, chemical-inventory, laboratory-automation, workflow-construction]
+      notes: "Chemistry-focused electronic laboratory notebook for experiments, substances, samples and reactions. Version 3.0.0 was released in March 2026; version 3 is supported through 31 October 2027. Self-hosting requires server deployment and maintenance."
+
+    - names: [eLabFTW]
+      interface: [web]
+      platforms: [linux]
+      tasks: [inventory-management, chemical-inventory, laboratory-automation]
+      license: AGPL-3.0
+      notes: "Self-hosted electronic lab notebook with experiment/protocol records, linked inventories for chemical products and other lab resources, equipment booking, team permissions and a REST API. Keep the instance patched and backed up."
+
+    - names: [Open Enventory]
+      interface: [web]
+      platforms: [linux]
+      tasks: [inventory-management, chemical-inventory, laboratory-automation]
+      license: AGPL-3.0
+      repository: []
+      documentation: https://sourceforge.net/projects/enventory/
+      notes: "Browser-based chemical inventory and ELN with structure/substructure search, reaction planning, spectra and literature management. The SourceForge project published an updated PHP 8+/MariaDB release on 29 October 2026; deployment and database maintenance are required."
+
+    - names: [openBIS]
+      interface: [web, api]
+      platforms: [linux]
+      tasks: [inventory-management, chemical-inventory, research-infrastructure, workflow-construction]
+      license: "Component-specific open-source licences; check the current distribution"
+      notes: "FAIR-oriented institutional research-data platform connecting digital notebooks, samples/materials inventory, metadata, experimental data, audit trails and analysis/workflow integrations. Plan the metadata model and institutional deployment before adoption."
+
+    - names: [KNIME Analytics Platform]
+      interface: [gui]
+      platforms: [linux, macos, windows]
+      tasks: [chemical-data-analysis, workflow-construction, pipeline-execution, machine-learning]
+      notes: "Visual, open-source workflow environment for connecting data sources, transforming and analysing data, modelling and creating reproducible analytical workflows. Particularly useful for interactive, low-code workflows."
+
+    - names: [Nextflow]
+      interface: [cli]
+      platforms: [linux, macos, windows]
+      tasks: [workflow-construction, pipeline-execution, research-infrastructure]
+      license: Apache-2.0
+      notes: "Open-source workflow orchestrator for portable, reproducible computational pipelines across local machines, HPC and cloud. Supports containerized execution and resuming workflows from checkpoints."
+
+    - names: [Zenodo]
+      interface: [web, api]
+      platforms: [web]
+      tasks: [research-infrastructure]
+      notes: "General-purpose repository for publishing and preserving research data, software, publications and other outputs. Published records receive persistent DOIs and can be versioned. Depositors remain responsible for selecting appropriate licences and checking third-party rights."
+
+    - names: [Chemotion Repository]
+      interface: [web, api]
+      platforms: [web]
+      tasks: [research-infrastructure, chemical-inventory]
+      notes: "Chemistry-specific repository for samples, reactions and analytical data, with structured metadata, review, embargoes, DOI assignment and links to Chemotion ELN. The repository software licence is separate from the licence attached to each deposited dataset."
+
   category_membership:
     target-identification:
       - 'Open Targets Platform'
