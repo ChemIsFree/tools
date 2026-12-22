@@ -2036,6 +2036,8 @@ category_curation:
       - 'MOSES'
       - 'Open Reaction Database'
       - 'USPTO Patent Reaction Dataset'
+    tools:
+      - 'DUBS'
     subcategories:
       core-cheminformatics-libraries:
         - 'RDKit'
