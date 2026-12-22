@@ -8955,6 +8955,11 @@ tools:
   catalogue: app
   domain:
   - organization
+  tasks:
+  - inventory-management
+  - chemical-inventory
+  - laboratory-automation
+  - workflow-construction
   category:
   - organization
   type: "software"
@@ -8994,6 +8999,9 @@ tools:
   domain:
   - organization
   - libraries-datasets
+  tasks:
+  - research-infrastructure
+  - chemical-inventory
   category:
   - organization
   - libraries-datasets
@@ -9068,6 +9076,10 @@ tools:
   catalogue: app
   domain:
   - organization
+  tasks:
+  - inventory-management
+  - chemical-inventory
+  - laboratory-automation
   category:
   - organization
   type: "software"
@@ -9105,6 +9117,11 @@ tools:
   catalogue: app
   domain:
   - organization
+  tasks:
+  - inventory-management
+  - chemical-inventory
+  - research-infrastructure
+  - workflow-construction
   category:
   - organization
   type: "software"
@@ -9142,6 +9159,10 @@ tools:
   catalogue: app
   domain:
   - organization
+  tasks:
+  - inventory-management
+  - chemical-inventory
+  - laboratory-automation
   category:
   - organization
   type: "software"
@@ -9361,6 +9382,8 @@ tools:
   domain:
   - organization
   - libraries-datasets
+  tasks:
+  - research-infrastructure
   category:
   - organization
   - libraries-datasets
