@@ -1913,45 +1913,47 @@ category_curation:
       - 'InChI software'
       - 'InChI Software'
     organization:
+      - 'CataList'
+      - 'DataWarrior'
+      - 'Open Enventory'
       - 'Chemotion ELN'
-      - 'Chemotion Repository'
-      - 'LabIMotion'
       - 'eLabFTW'
       - 'openBIS'
-      - 'Indigo ELN'
-      - 'LabTrove'
-      - 'Open Enventory'
-      - 'RSpace'
-      - 'Jupyter + Git'
-      - 'Jupyter'
-      - 'KNIME'
-      - 'Snakemake'
+      - 'KNIME Analytics Platform'
       - 'Nextflow'
-      - 'Galaxy'
-      - 'conda / mamba'
-      - 'conda'
-      - 'mamba'
-      - 'Docker'
-      - 'Git / GitHub'
-      - 'Git'
-      - 'GitHub'
-      - 'DVC'
-      - 'Zotero'
-      - 'JabRef'
-      - 'Obsidian'
       - 'Zenodo'
-      - 'Figshare'
-      - 'OSF'
-      - 'Open Science Framework'
-      - 'ChemRxiv'
-      - 'DataLad'
-      - 'Apptainer'
-      - 'conda-lock'
-      - 'Pixi'
-      - 'JupyterLab'
-      - 'Conda'
-      - 'Mamba'
-      - 'Docker Engine'
+      - 'Chemotion Repository'
+# Organization is a small, practical shortlist for compound records, lab documentation,
+# workflow reproducibility and research-data deposition.
+  organization:
+    keep:
+      - 'CataList'
+      - 'DataWarrior'
+      - 'Open Enventory'
+      - 'Chemotion ELN'
+      - 'eLabFTW'
+      - 'openBIS'
+      - 'KNIME Analytics Platform'
+      - 'Nextflow'
+      - 'Zenodo'
+    resources:
+      - 'Chemotion Repository'
+    subcategories:
+      chemical-inventory-and-compound-data:
+        - 'CataList'
+        - 'DataWarrior'
+        - 'Open Enventory'
+      electronic-lab-notebooks-and-lab-data-management:
+        - 'Chemotion ELN'
+        - 'eLabFTW'
+        - 'openBIS'
+      workflow-construction-and-orchestration:
+        - 'KNIME Analytics Platform'
+        - 'Nextflow'
+      research-data-repositories-and-archiving:
+        - 'Zenodo'
+        - 'Chemotion Repository'
+
 # Libraries and Datasets is an explicit shortlist of reusable libraries, reference databases,
   # compound collections and benchmark datasets. Resource order is the editorial display priority.
   libraries-datasets:
