@@ -349,7 +349,7 @@ def main():
                         )
                 return rows
 
-            if category_groups:
+            if category_groups and domain_id in {"target-identification", "protein-structures", "visualization", "binding-pockets"}:
                 output.append("## Applications")
                 assigned = []
                 for subcategory_id, aliases in category_groups.items():
@@ -509,7 +509,7 @@ def main():
                     "Predicted structures, experimental archives, vendor catalogues and curated "
                     "benchmark sets are not interchangeable.\n"
                 )
-            elif category_groups:
+            elif category_groups and domain_id in {"target-identification", "protein-structures", "visualization", "binding-pockets"}:
                 output.append("\\n## Supporting Resources\\n")
                 assigned = []
                 for subcategory_id, aliases in category_groups.items():
