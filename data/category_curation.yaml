@@ -413,7 +413,6 @@ category_curation:
       - "DynaMut2"
       - "GeneMANIA"
       - "OmniPath"
-      - "Open Targets"
       - "PatentChem"
       - "PDBe-KB"
       - "Reactome"
@@ -456,7 +455,6 @@ category_curation:
         - "DynaMut2"
         - "GeneMANIA"
         - "OmniPath"
-        - "Open Targets"
         - "PatentChem"
         - "PDBe-KB"
         - "Reactome"
@@ -529,6 +527,8 @@ category_curation:
       - "NMRcanvas (AshifLabs)"
       - "NMRium"
       - "DataWarrior"
+      - "MolVE"
+      - "Foldseek"
       - "3Dmol.js"
       - "NGL Viewer"
       - "nglview"
@@ -556,6 +556,7 @@ category_curation:
       biological-and-screening-data-visualization: "H. Biological and screening data visualization resources"
       trajectory-and-structure-analysis-libraries: "I. Trajectory and structure analysis libraries"
       structural-reference-resources: "J. Structural reference resources"
+      protein-structure-search-and-comparison: "K. Protein structure search and comparison"
     subcategories:
       chemical-structure-and-reaction-drawing:
         - "CataList"
@@ -600,6 +601,7 @@ category_curation:
         - "NMRium"
       chemical-data-and-assay-visualization:
         - "DataWarrior"
+        - "MolVE"
       molecular-visualization-libraries:
         - "3Dmol.js"
         - "NGL Viewer"
@@ -621,6 +623,8 @@ category_curation:
       structural-reference-resources:
         - "PDBsum"
         - "RCSB Protein Data Bank (PDB)"
+      protein-structure-search-and-comparison:
+        - "Foldseek"
   protein-structures:
     keep:
       - "AlphaFold Server"
@@ -1761,7 +1765,6 @@ category_curation:
       - "DynaMut2"
       - "GeneMANIA"
       - "OmniPath"
-      - "Open Targets"
       - "PatentChem"
       - "PDBe-KB"
       - "Reactome"
@@ -1901,6 +1904,8 @@ category_curation:
       - "MDAnalysis"
       - "PDBsum"
       - "RCSB Protein Data Bank (PDB)"
+      - "MolVE"
+      - "Foldseek"
     binding-pockets:
       - "AE-PocketMiner"
       - "CAVIAR"
