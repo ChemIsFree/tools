@@ -17,7 +17,6 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 | [DGIdb](https://github.com/griffithlab/dgi-db) | Target Assessment & Validation | Free / Open Source | — | — | registry-listed |
 | [DynaMut2](https://biosig.lab.uq.edu.au/dynamut2/) | Target Assessment & Validation; Free-Energy Calculations | Free | GUI / Web | Web | Curated Resource |
 | [FastTargetPred](https://github.com/ludovicchaput/FastTargetPred) | Bioactivity Analysis; Compound Library Search; Chemical Data Analysis | Free / Open Source | GUI / Web | — | registry-listed |
-| [FTMap](https://ftmap.bu.edu/) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [GeneMANIA](https://genemania.org) | Target Assessment & Validation | Free | GUI / Web | Web | registry-listed |
 | [LigTMap](https://bidd.group/LigTMap/) | Target Assessment & Validation | Free | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [MolTarPred](http://moltarpred.marseille.inserm.fr/) | Target Assessment & Validation; Bioactivity Analysis | Free | GUI / Web | Web | Curated Resource |
@@ -28,7 +27,6 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 | [PharmMapper](https://www.lilab-ecust.cn/pharmmapper/) | Target Assessment & Validation; Pharmacophore Modelling | Free | GUI / Web | Web | Curated Resource |
 | [PLATO](http://plato.uniba.it/) | Molecular Docking; Structure-Based Virtual Screening; Bioactivity Analysis | Free | GUI / Web | — | registry-listed |
 | [PPB2](https://ppb2.gdb.tools/) | Target Assessment & Validation; ADME Prediction | Free | GUI / Web | Web | Curated Resource |
-| [ProteinsPlus / DoGSiteScorer](https://proteins.plus/) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [Reactome](https://reactome.org/) | Target Assessment & Validation | Free | GUI / Web | Web | Curated Resource |
 | [Similarity Ensemble Approach (SEA)](https://sea.bkslab.org/) | Target Assessment & Validation | Free | GUI / Web | Web | Curated Resource |
 | [SSM-DTA](https://github.com/QizhiPei/SSM-DTA) | Target Assessment & Validation | Free / Open Source | — | — | registry-listed |

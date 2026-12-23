@@ -40,7 +40,6 @@ Molecular and protein visualisation, spectroscopy data processing, scientific gr
 | [PoseView](https://proteins.plus/) | — | Free Web | GUI / Web | Web | Curated Resource |
 | [ProLIF](https://prolif.readthedocs.io/) | Interaction Analysis; Data Curation; Chemical Data Analysis; Pipeline Execution | Free / Open Source | CLI | Linux / Macos / Windows | Curated Resource |
 | [Protein Design Visualizer (PDV)](https://pdv.naturalantibody.com/) | Molecular Visualization; Protein Structure Prediction | Free | GUI / Web | Web | Curated Resource |
-| [PyMOL (open-source build)](https://pymol.org/) | Molecular Visualization; 3D Structure Analysis | Free / Open Source | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [PyMOL Open-Source](https://www.pymol.org/) | Molecular Visualization; 3D Structure Analysis; Binding-Site Analysis | Free / Open Source | GUI / Web | Linux / Macos / Windows | Curated Resource |
 | [Reactio Draw](https://paivel.github.io/reactio-draw/web/) | Chemical Structure Drawing & Editing | Free / Open Source | GUI / Web | Web / Linux / Macos / Windows | Curated Resource |
 | [ReShiki](https://reshiki.com/) | Chemical Structure Drawing & Editing; NMR Spectroscopy Processing & Analysis | Free / Open Source | GUI / Web + CLI | Linux / Macos / Windows / Web | Curated Resource |
