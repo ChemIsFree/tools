@@ -300,109 +300,98 @@ def main():
         # -------------------------------------------------
 
         if applications:
+            category_rule = (curation_data.get("category_curation", {}) or {}).get(domain_id, {}) or {}
+            category_groups = category_rule.get("subcategories") or {}
+            category_labels = category_rule.get("subcategory_labels") or {}
 
-            if domain_id == "organization":
+            def render_application_rows(group_apps, organization=False, aliases=None):
+                rows = []
+                for tool in group_apps:
+                    name = tool.get("name", "Unnamed")
+                    website = tool.get("website", "")
+                    if website:
+                        name = f"[{name}]({website})"
+                    task_names = [
+                        get_task_name(taxonomy, task_id)
+                        for task_id in tool.get("tasks", [])
+                    ]
+                    interfaces = tool.get("interface", [])
+                    interface = []
+                    if "gui" in interfaces or "web" in interfaces:
+                        interface.append("GUI / Web")
+                    if "cli" in interfaces:
+                        interface.append("CLI")
+
+                    if organization:
+                        organization_rule = (curation_data.get("category_curation", {}) or {}).get("organization", {}) or {}
+                        organization_groups = organization_rule.get("subcategories") or {}
+                        organization_area = next(
+                            (group_id.replace("-", " ").title() for group_id, values in organization_groups.items()
+                             if name_matches(tool, values or [])),
+                            "—",
+                        )
+                        rows.append(
+                            "| " + f"{name} | {organization_area} | " +
+                            f"{'; '.join(task_names) or '—'} | " +
+                            f"{format_list(tool.get('access', []))} | " +
+                            f"{' + '.join(interface) or '—'} | " +
+                            f"{format_list(tool.get('platforms', []))} | " +
+                            f"{format_status(tool.get('chemisfree_status'))} |"
+                        )
+                    else:
+                        rows.append(
+                            "| " + f"{name} | " +
+                            f"{'; '.join(task_names) or '—'} | " +
+                            f"{format_list(tool.get('access', []))} | " +
+                            f"{' + '.join(interface) or '—'} | " +
+                            f"{format_list(tool.get('platforms', []))} | " +
+                            f"{format_status(tool.get('chemisfree_status'))} |"
+                        )
+                return rows
+
+            if category_groups:
+                output.append("## Applications")
+                assigned = []
+                for subcategory_id, aliases in category_groups.items():
+                    group_apps = [tool for tool in applications if name_matches(tool, aliases or [])]
+                    assigned.extend(group_apps)
+                    if not group_apps:
+                        continue
+                    heading = category_labels.get(
+                        subcategory_id,
+                        subcategory_id.replace("-", " ").title(),
+                    )
+                    output.append(f"\n### {heading}\n")
+                    output.append("| Application | Tasks | Access | Interface | Platforms | Status |")
+                    output.append("|---|---|---|---|---|---|")
+                    group_apps = sorted(
+                        group_apps,
+                        key=lambda item: next(
+                            (index for index, alias in enumerate(aliases or []) if name_matches(item, [alias])),
+                            len(aliases or []),
+                        ),
+                    )
+                    output.extend(render_application_rows(group_apps))
+                unmatched = [tool.get("name", tool.get("id", "Unnamed")) for tool in applications
+                             if not any(name_matches(tool, aliases or []) for aliases in category_groups.values())]
+                if unmatched:
+                    raise ValueError(f"{domain_id} applications missing subcategory assignments: {unmatched}")
+            elif domain_id == "organization":
                 output.append("| Application | Workflow area | Tasks | Access | Interface | Platforms | Status |")
                 output.append("|---|---|---|---|---|---|---|")
+                organization_order = category_rule.get("keep") or []
+                ordered = sorted(
+                    applications,
+                    key=lambda item: next(
+                        (index for index, alias in enumerate(organization_order) if name_matches(item, [alias])),
+                        len(organization_order),
+                    ),
+                )
+                output.extend(render_application_rows(ordered, organization=True))
             else:
                 output.append("| Application | Tasks | Access | Interface | Platforms | Status |")
                 output.append("|---|---|---|---|---|---|")
-
-
-            for tool in sorted(
-                applications,
-                key=lambda item: (
-                    next(
-                        (index for index, alias in enumerate(
-                            ((curation_data.get("category_curation", {}) or {}).get(domain_id, {}) or {}).get("keep") or []
-                        ) if name_matches(item, [alias])),
-                        10**6,
-                    )
-                    if domain_id == "organization"
-                    else item.get("name", "").lower()
-                )
-            ):
-
-                name = tool.get(
-                    "name",
-                    "Unnamed"
-                )
-
-                website = tool.get(
-                    "website",
-                    ""
-                )
-
-                if website:
-
-                    name = (
-                        f"[{name}]"
-                        f"({website})"
-                    )
-
-
-                task_names = [
-                    get_task_name(
-                        taxonomy,
-                        task_id
-                    )
-                    for task_id in tool.get(
-                        "tasks",
-                        []
-                    )
-                ]
-
-
-                interface = []
-
-                interfaces = tool.get(
-                    "interface",
-                    []
-                )
-
-                if (
-                    "gui" in interfaces
-                    or "web" in interfaces
-                ):
-
-                    interface.append(
-                        "GUI / Web"
-                    )
-
-                if "cli" in interfaces:
-
-                    interface.append(
-                        "CLI"
-                    )
-
-
-                if domain_id == "organization":
-                    organization_groups = (curation_data.get("category_curation", {}) or {}).get("organization", {}).get("subcategories", {}) or {}
-                    organization_area = next(
-                        (group_id.replace("-", " ").title() for group_id, aliases in organization_groups.items()
-                         if name_matches(tool, aliases or [])),
-                        "—",
-                    )
-                    output.append(
-                        "| "
-                        f"{name} | "
-                        f"{organization_area} | "
-                        f"{'; '.join(task_names) or '—'} | "
-                        f"{format_list(tool.get('access', []))} | "
-                        f"{' + '.join(interface) or '—'} | "
-                        f"{format_list(tool.get('platforms', []))} | "
-                        f"{format_status(tool.get('chemisfree_status'))} |"
-                    )
-                else:
-                    output.append(
-                        "| "
-                        f"{name} | "
-                        f"{'; '.join(task_names) or '—'} | "
-                        f"{format_list(tool.get('access', []))} | "
-                        f"{' + '.join(interface) or '—'} | "
-                        f"{format_list(tool.get('platforms', []))} | "
-                        f"{format_status(tool.get('chemisfree_status'))} |"
-                    )
+                output.extend(render_application_rows(sorted(applications, key=lambda item: item.get("name", "").lower())))
 
 
         else:
@@ -520,6 +509,44 @@ def main():
                     "Predicted structures, experimental archives, vendor catalogues and curated "
                     "benchmark sets are not interchangeable.\n"
                 )
+            elif category_groups:
+                output.append("\\n## Supporting Resources\\n")
+                assigned = []
+                for subcategory_id, aliases in category_groups.items():
+                    group_resources = [tool for tool in resources if name_matches(tool, aliases or [])]
+                    assigned.extend(group_resources)
+                    if not group_resources:
+                        continue
+                    heading = category_labels.get(
+                        subcategory_id,
+                        subcategory_id.replace("-", " ").title(),
+                    )
+                    output.append(f"\\n### {heading}\\n")
+                    output.append("| Resource | Type | Primary use | Access | Licence |")
+                    output.append("|---|---|---|---|---|")
+                    for tool in sorted(
+                        group_resources,
+                        key=lambda item: next(
+                            (index for index, alias in enumerate(aliases or []) if name_matches(item, [alias])),
+                            len(aliases or []),
+                        ),
+                    ):
+                        name = tool.get("name", "Unnamed")
+                        website = tool.get("website", "")
+                        if website:
+                            name = f"[{name}]({website})"
+                        resource_type = tool.get("resource_type") or tool.get("type", "resource")
+                        description = " ".join(str(tool.get("description") or "—").split()).replace("|", "&#124;")
+                        licence = str(tool.get("license") or "Not specified").replace("|", "&#124;")
+                        output.append(
+                            "| " + f"{name} | " + f"{resource_type} | " +
+                            f"{description} | " + f"{format_list(tool.get('access', []))} | " +
+                            f"{licence} |"
+                        )
+                unmatched = [tool.get("name", tool.get("id", "Unnamed")) for tool in resources
+                             if not any(name_matches(tool, aliases or []) for aliases in category_groups.values())]
+                if unmatched:
+                    raise ValueError(f"{domain_id} resources missing subcategory assignments: {unmatched}")
             else:
                 output.append("\\n## Supporting Resources\\n")
                 output.append("| Resource | Type | Tasks | Access | Interface |")
