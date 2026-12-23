@@ -71,6 +71,7 @@ Molecular and protein visualisation, spectroscopy data processing, scientific gr
 |---|---|---|---|---|---|
 | [DataWarrior](https://openmolecules.org/datawarrior/) | Bioactivity Analysis; Data Curation; Chemical Data Analysis; Molecular Descriptors & Properties; Scaffold Analysis; QSAR & Predictive Modelling; Structure Conversion; Molecular Visualization | Free / Open Source | GUI / Web | Linux / Macos / Windows / Desktop | Curated Resource |
 | [MolVE](https://github.com/drigoni/MolVE) | Chemical Data Analysis; Molecular Visualization; Machine Learning; Workflow Construction | Free / Open Source | GUI / Web | Linux | Curated Resource |
+| [Breeze](https://github.com/potdarswapnil/Breeze) | Bioactivity Analysis; Compound Library Search; Molecular Visualization; Data Curation | Free / Open Source | GUI / Web | — | registry-listed |
 
 ### K. Protein structure search and comparison
 
