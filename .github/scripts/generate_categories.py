@@ -166,15 +166,21 @@ def main():
                 for tool in tools if tool.get("website")
             }
             curated_imports = []
+            seen_names = set(primary_names)
+            seen_urls = set(primary_urls)
             for source_item in imported_tools:
                 item = dict(source_item)
                 if not name_matches(item, selected_keep):
                     continue
                 item_name = normalized_name(item.get("name"))
                 item_url = str(item.get("website") or "").strip().lower().rstrip("/")
-                if item_name in primary_names or (item_url and item_url in primary_urls):
+                if (item_name and item_name in seen_names) or (item_url and item_url in seen_urls):
                     continue
                 curated_imports.append(item)
+                if item_name:
+                    seen_names.add(item_name)
+                if item_url:
+                    seen_urls.add(item_url)
 
             curated_pool = [dict(tool) for tool in tools] + curated_imports
             for item in curated_pool:
@@ -201,15 +207,21 @@ def main():
                 for tool in tools if tool.get("website")
             }
             curated_imports = []
+            seen_names = set(primary_names)
+            seen_urls = set(primary_urls)
             for source_item in imported_tools:
                 item = dict(source_item)
                 if not name_matches(item, selected_keep):
                     continue
                 item_name = normalized_name(item.get("name"))
                 item_url = str(item.get("website") or "").strip().lower().rstrip("/")
-                if item_name in primary_names or (item_url and item_url in primary_urls):
+                if (item_name and item_name in seen_names) or (item_url and item_url in seen_urls):
                     continue
                 curated_imports.append(item)
+                if item_name:
+                    seen_names.add(item_name)
+                if item_url:
+                    seen_urls.add(item_url)
 
             curated_pool = [dict(tool) for tool in tools] + curated_imports
             for item in curated_pool:
