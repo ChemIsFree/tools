@@ -311,11 +311,11 @@ domains:
       - zenodo
   visualization:
     tools:
+      - catalist
       - datawarrior
       - assayer-chimera
       - pdv
       - pymol-open-source
-      - catalist
       - ketcher
       - octet-draw
       - molview
@@ -333,7 +333,6 @@ domains:
       - nmrium
       - chemex
       - multinmrfit
-
   laboratory-workflows:
     tools:
       - catalist
