@@ -528,6 +528,7 @@ category_curation:
       - "NMRium"
       - "DataWarrior"
       - "MolVE"
+      - "BREEZE"
       - "Foldseek"
       - "3Dmol.js"
       - "NGL Viewer"
@@ -602,6 +603,7 @@ category_curation:
       chemical-data-and-assay-visualization:
         - "DataWarrior"
         - "MolVE"
+        - "BREEZE"
       molecular-visualization-libraries:
         - "3Dmol.js"
         - "NGL Viewer"
@@ -1906,6 +1908,7 @@ category_curation:
       - "RCSB Protein Data Bank (PDB)"
       - "MolVE"
       - "Foldseek"
+      - "BREEZE"
     binding-pockets:
       - "AE-PocketMiner"
       - "CAVIAR"
