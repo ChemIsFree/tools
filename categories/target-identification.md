@@ -18,7 +18,6 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 | [DynaMut2](https://biosig.lab.uq.edu.au/dynamut2/) | Target Assessment & Validation; Free-Energy Calculations | Free | GUI / Web | Web | Curated Resource |
 | [GeneMANIA](https://genemania.org) | Target Assessment & Validation | Free | GUI / Web | Web | registry-listed |
 | [OmniPath](https://omnipathdb.org) | Target Assessment & Validation | Free / Open Source | — | — | registry-listed |
-| [Open Targets](https://www.opentargets.org) | Research Computing & Infrastructure; Pipeline Execution | Free | GUI / Web | — | registry-listed |
 | [PatentChem](https://github.com/learningmatter-mit/PatentChem) | QSAR & Predictive Modelling; Machine Learning; Clinical & Regulatory Evidence; Chemical Data Analysis | Free / Open Source | — | — | registry-listed |
 | [PDBe-KB](https://www.ebi.ac.uk/pdbe/pdbe-kb/) | Target Assessment & Validation | Free | GUI / Web | Web | registry-listed |
 | [Reactome](https://reactome.org/) | Target Assessment & Validation | Free | GUI / Web | Web | Curated Resource |
@@ -49,10 +48,6 @@ Tools and evidence for discovering, prioritising, and validating biological targ
 |---|---|---|---|---|---|
 | [DataWarrior](https://openmolecules.org/datawarrior/) | Bioactivity Analysis; Data Curation; Chemical Data Analysis; Molecular Descriptors & Properties; Scaffold Analysis; QSAR & Predictive Modelling; Structure Conversion; Molecular Visualization | Free / Open Source | GUI / Web | Linux / Macos / Windows / Desktop | Curated Resource |
 \n## Supporting Resources\n
-\n### A. Target evidence, genetics and pathway context\n
-| Resource | Type | Primary use | Access | Licence |
-|---|---|---|---|---|
-| [Open Targets Platform](https://platform.opentargets.org/) | database | Open target-disease evidence platform that integrates genetic, clinical, molecular and literature evidence to support target prioritization. | Free | Not specified |
 \n### D. Target, disease and pharmacology databases\n
 | Resource | Type | Primary use | Access | Licence |
 |---|---|---|---|---|
